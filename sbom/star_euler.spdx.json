@@ -5,7 +5,7 @@
  "name": "star-euler-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_euler-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "f5210d0daff1e8d49831fc39103b80c08733cd737a4bdfc46f62b0b45c675475"
+     "checksumValue": "7000ca550477c6dd14caa6c0e01c63d385af7aef8495e0ed2978a14d1b5a998a"
     }
    ]
   }

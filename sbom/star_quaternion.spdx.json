@@ -5,7 +5,7 @@
  "name": "star-quaternion-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_quaternion-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "430e95831f777b83a53b12ae0656ffdf6767be203c89d871af85b228fd481728"
+     "checksumValue": "2190254399de56282d90a6962e2a4cd177acf27d57df3b679627f4147c0eaf37"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-polyfit-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_polyfit-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "616c010fbd18444cc0abe542ab7a3d0136dceca9fe040ab16fe2c2fc37782741"
+     "checksumValue": "f5b10bad3cd7e24e712ecf9ef82da76d09a792776559190eeead1f8ae3cecd06"
     }
    ]
   }

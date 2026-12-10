@@ -5,7 +5,7 @@
  "name": "star-wahba-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_wahba-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "05048a9f6ab028fda740fe073cb059e8de8c4ea3528faa5a84a075e3755efe95"
+     "checksumValue": "44e9d0f3bdff72f0b5cc3a9bd8086577ed0ec02486401af5518430c66eed685a"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-polar-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_polar-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "bd293a1f4906e220537a3e469c2bbd8ee289608964139b29fc8ddb6a2df50874"
+     "checksumValue": "662a0b187d86c8f449d1919ded8d9c47afdfe549f00ac66b96baa55a0a42dbf0"
     }
    ]
   }

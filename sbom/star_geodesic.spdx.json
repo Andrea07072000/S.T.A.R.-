@@ -5,7 +5,7 @@
  "name": "star-geodesic-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_geodesic-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "0cf7a6be4b28670a1561fb84a1301aefe6ce981ff37f707184f7d3552b83f4ee"
+     "checksumValue": "ab302f57c0d585bd3e8165049e9bef304ab9d98c968498d33a42df5033e9237b"
     }
    ]
   }

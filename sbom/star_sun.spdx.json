@@ -5,7 +5,7 @@
  "name": "star-sun-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_sun-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "69697d6271d432c338befc5cbb66e5f9924eddc93274243d3dbcb5710dc46f30"
+     "checksumValue": "4ddfacb4a583ad681e92f62440c202bbbbf52d926230828b59e43c386e35091f"
     }
    ]
   }

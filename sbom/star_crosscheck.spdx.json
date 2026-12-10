@@ -5,7 +5,7 @@
  "name": "star-crosscheck-0.1.3",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_crosscheck-0.1.3-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "74d4c6702c37d4b8208437799b7e27ff85eff47209d3b8646540b32a6ef9ba8c"
+     "checksumValue": "b67f821370ea90ffe85f6c2987b99dab6178e81e2f1501bc7bda234de193624b"
     }
    ]
   }

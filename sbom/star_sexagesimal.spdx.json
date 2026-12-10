@@ -5,7 +5,7 @@
  "name": "star-sexagesimal-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_sexagesimal-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "a910128f6b9e45f116a4c87f9f8e5fcd923762624bb7008877789f30f147d0f6"
+     "checksumValue": "5011e0325a4e77170386deb38d53404926e165441c5b01993804c49419a9310b"
     }
    ]
   }

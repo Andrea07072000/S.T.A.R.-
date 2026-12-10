@@ -5,7 +5,7 @@
  "name": "star-coverage-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_coverage-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "ad6bb391b718a42ef1ad19a6baa42c61c5bff1618356e1eda5f21dfe11d7dded"
+     "checksumValue": "b803a7182bae63a0a76ebb39c6e118a094cbfe965c264680c3ff86d77919f9ab"
     }
    ]
   }

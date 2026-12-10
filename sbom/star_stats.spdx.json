@@ -5,7 +5,7 @@
  "name": "star-stats-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_stats-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "8e2c29ccbecf8df18677cd7da4d8d79e1121b2d30046514615ccbeb3a38b2346"
+     "checksumValue": "a27856671489ebc2c80973d5309fcb8a666110736ec868b670bc7df4ec65b83f"
     }
    ]
   }

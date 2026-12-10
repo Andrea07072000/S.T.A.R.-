@@ -5,7 +5,7 @@
  "name": "star-interp-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_interp-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "8c22695d26efd9e342b74c5c946afa4fb60402fed72bd2d293821a0f2b1fba3a"
+     "checksumValue": "d197383365d662c1d7bc615a638474a0b1315f97a4bda01d2f96ef96d42370e8"
     }
    ]
   }

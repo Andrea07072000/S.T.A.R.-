@@ -5,7 +5,7 @@
  "name": "star-coords-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_coords-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "917423be232abdd1bc84af927582cad684dee7bc28e533156734397864608d88"
+     "checksumValue": "e74c87ac8f0a4b17a0213a358e77f30981cecfedb0ce0f5c5204266b5be048bf"
     }
    ]
   }

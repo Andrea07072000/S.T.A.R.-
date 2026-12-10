@@ -5,7 +5,7 @@
  "name": "star-tdb-0.1.1",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_tdb-0.1.1-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "3aada475a4d3da441ef407c32283ed02b4ddf2e2c55c2eecf760771fc9dc9020"
+     "checksumValue": "dd9a4708d64778025feac54c001f1fd804680d6bf0f3caa2ff735cb8ed26486b"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-mrp-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_mrp-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "f474e90e1a9e8387d452e0dc1d32681994b872fa16d409c53dcf8cc6519821e1"
+     "checksumValue": "fc2cf5f7d17bcd1ca58707c6b2642ebcf90bcc8ce73f573612da75067324c3a1"
     }
    ]
   }

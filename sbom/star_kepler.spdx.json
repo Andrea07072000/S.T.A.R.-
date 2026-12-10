@@ -5,7 +5,7 @@
  "name": "star-kepler-0.1.1",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_kepler-0.1.1-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "c6fc02abe69476e4c05ba00f6d8f1f10c5ee1bc61be40c582388a4cff740723b"
+     "checksumValue": "024e35da4ee1ac97d77a4eb8af15e3652f3dc8c85e801c05b7cab9094808ab5e"
     }
    ]
   }

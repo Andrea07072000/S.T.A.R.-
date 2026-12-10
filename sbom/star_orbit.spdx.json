@@ -5,7 +5,7 @@
  "name": "star-orbit-0.2.2",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_orbit-0.2.2-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "f747d3760ff712e4987983f90a46a9c00ba22118f9188924057c0e0570f06aa6"
+     "checksumValue": "b7c8e01ad33d42916264e31cf3a27dbb3f315fa05c02ae4598e3d631414009af"
     }
    ]
   }

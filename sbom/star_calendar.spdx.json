@@ -5,7 +5,7 @@
  "name": "star-calendar-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_calendar-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "aaf1935eab5a4881b96cc921ea837d134978b0b6bf1ac9ce458d2fdec095f3e4"
+     "checksumValue": "aacad5ab4cb0e78464d1e007c19bde8aec9b69274c5375a0822065b9a8d70fa0"
     }
    ]
   }

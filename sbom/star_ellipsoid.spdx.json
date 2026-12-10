@@ -5,7 +5,7 @@
  "name": "star-ellipsoid-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_ellipsoid-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "1bd2876ff9a294f4d5958f1095ca2fbbae69f000f6e30637abb9868e15272ce8"
+     "checksumValue": "1aa6085bb70dadc33254ab2e9ba9fac4d475e97783c23e521aa07d023ae40a11"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-ecliptic-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_ecliptic-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "c1d211acbe1e215e0bd811739f1366c0dfcc01f8fea900ff546b98934fe3a042"
+     "checksumValue": "826ffeece5c466c9070f6a53f5ebd5b2f4e019a7e06e1e6cde731a89a625a437"
     }
    ]
   }

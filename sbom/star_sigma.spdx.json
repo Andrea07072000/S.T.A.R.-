@@ -5,7 +5,7 @@
  "name": "star-sigma-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_sigma-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "9583d3a83437afb84c4f536a6e484a4728ec0de9b7afcd40b48b65a4b2aa8360"
+     "checksumValue": "0c621494ed6fc42068dd6cf4a659aed49d210fd0ef6257db1b2ab40d9ea10a9f"
     }
    ]
   }

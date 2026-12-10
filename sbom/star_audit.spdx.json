@@ -5,7 +5,7 @@
  "name": "star-audit-0.13.1",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_audit-0.13.1-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-09T00:00:00Z",
+  "created": "2026-12-10T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "b348d4a910517f976e131aff582d6b9b699ac62e8c2cdf5e520cb660810b265b"
+     "checksumValue": "9e7b42e6345ba1be3583b09e549d19507c8f60bf1e4978254a89d9e05d02ab6b"
     }
    ]
   },
