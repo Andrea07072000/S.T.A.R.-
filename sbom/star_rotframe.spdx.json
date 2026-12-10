@@ -5,7 +5,7 @@
  "name": "star-rotframe-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_rotframe-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "d7aaea061958485f24123ae989346f2aa0d7cf58bc29e347037fe0f363b4c9c9"
+     "checksumValue": "5b7c71d304bc54ba81e47ee407ebd71152e19d7b3afbee7e38bb7ba8162df4d5"
     }
    ]
   }

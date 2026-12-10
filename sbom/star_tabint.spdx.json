@@ -5,7 +5,7 @@
  "name": "star-tabint-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_tabint-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "4ba5a650d4d9137d710344d359cdef0a3ff25604e3ca5f9cfbda576732c26174"
+     "checksumValue": "ab4bf3f89bdd164c12ee29d5380210efb69063175c2c8679bdc402d8162a4382"
     }
    ]
   }

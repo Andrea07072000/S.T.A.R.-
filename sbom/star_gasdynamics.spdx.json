@@ -5,7 +5,7 @@
  "name": "star-gasdynamics-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_gasdynamics-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "963345570acc0a9acb5b0707b2da5603bd57f3fb4d986a27325f688995a16882"
+     "checksumValue": "b051c99cb7fd119638a01bdbe31533425eba83de674e72128deddf6fbf66a019"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-linsolve-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_linsolve-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "d25db3fe0969af8fb036cfd5b3f72b12d152a77123e9a842ad8e81a306c95100"
+     "checksumValue": "e988867e6ffbbc39c3982752561e4ac33abd9bbe16ebbc04e9df878a03546248"
     }
    ]
   }

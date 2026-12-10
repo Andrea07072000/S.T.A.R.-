@@ -5,7 +5,7 @@
  "name": "star-wrap-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_wrap-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "fcbc3e630b7ce6d55e22436c1056a2c12e8b54c78b9127f4e66a8690749e1f30"
+     "checksumValue": "df7be0cfce3eee9757bf360c86c7b6d1fa0450e583b42cfcb9e876b796b9f745"
     }
    ]
   }

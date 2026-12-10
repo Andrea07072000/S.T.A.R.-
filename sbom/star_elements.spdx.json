@@ -5,7 +5,7 @@
  "name": "star-elements-0.2.4",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_elements-0.2.4-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "bb7b96a3fbd632fd7cf99f4ebb30eb90a23fbffaa237e4e33286bd343599518f"
+     "checksumValue": "cef88f0a0babe9203f227386336ca5f9665690d54db8d131fd85758d7a2336f1"
     }
    ]
   }

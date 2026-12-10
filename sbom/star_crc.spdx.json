@@ -5,7 +5,7 @@
  "name": "star-crc-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_crc-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "743b7ca13aa60b40edcc446907f297b7ca5903e219ffca19040db83855b5af4a"
+     "checksumValue": "75f01eb8751935c01a1bfe32cb23eb73e7a86fc7a54ad048907b899fc6ffce48"
     }
    ]
   }

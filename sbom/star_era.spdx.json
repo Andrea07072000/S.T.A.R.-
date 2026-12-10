@@ -5,7 +5,7 @@
  "name": "star-era-0.1.2",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_era-0.1.2-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "b0f62feaae0ee3707c0a6c28debd06df9f76c522aa44f26123f0fe4507e5b68a"
+     "checksumValue": "4e7928538115255f9e5295155990fa802c7787c26a9d856a68d49e3dba10ff8b"
     }
    ]
   }

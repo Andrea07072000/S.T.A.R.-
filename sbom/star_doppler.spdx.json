@@ -5,7 +5,7 @@
  "name": "star-doppler-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_doppler-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "271e2accdcdd4a612d9d25877364ed040ceb7361457f5a1c8c08b4c65ce77583"
+     "checksumValue": "0f2dd474d8de1c01a0c568a28800e3e2ccb8b463c172ebcdfdfd6f8dc82f6e46"
     }
    ]
   }

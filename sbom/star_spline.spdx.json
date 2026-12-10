@@ -5,7 +5,7 @@
  "name": "star-spline-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_spline-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-11-23T00:00:00Z",
+  "created": "2026-12-09T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "24ccc0ee6622fe252b512569896acc164055b71da6439890b17670fd106dd4fa"
+     "checksumValue": "beeff195761441c6783aef413834171e367fe5dea11eae1af4c98c418de34511"
     }
    ]
   }
