@@ -1,0 +1,152 @@
+{
+  "schema": "star.virtual_mission_dossier.v2",
+  "version": "0.2.0",
+  "generated_utc": "2026-12-10T20:04:32Z",
+  "mission_name": "Mars Departure & Sabatier CO2 ISRU Mission Verification",
+  "overall_verdict": "PASS",
+  "disclaimer": "Engineering verification dossier computed from real open-source solvers under declared models. Not flight-qualified certification.",
+  "inputs_sha256": "3163415044797cddcbc2ca27b0e5f720d10b2eb7540a95406e1044ac3de51018",
+  "stages": {
+    "stage_1a_spice_orbit": {
+      "engine": "NASA NAIF CSPICE_N0067 (spiceypy 8.4.0) + Astropy 8.0.3",
+      "body": "earth",
+      "r0_km": 6878.1,
+      "v_circ_km_s": 7.612628,
+      "inclination_deg": 28.5,
+      "orbital_period_s": 5676.933,
+      "one_orbit_closure_error_m": 0.0,
+      "specific_energy_rel_err": 0.0,
+      "verdict": "PASS"
+    },
+    "stage_1b_conjunction_sentinel": {
+      "engine": "S.T.A.R. Orbit Risk Sentinel v0.3.0",
+      "hbr_m": 15.0,
+      "pc_2d": 0.0,
+      "max_pc_threshold": 0.0001,
+      "sentinel_verdict": "INCONCLUSIVE",
+      "in_2d_envelope": true,
+      "verdict": "PASS"
+    },
+    "stage_1c_sgp4_tle": {
+      "engine": "Vallado SGP4 2.27 (MIT)",
+      "satnum": 25544,
+      "inclination_deg": 51.6416,
+      "eccentricity": 0.00067,
+      "alt_t0_km": 342.089,
+      "alt_t1_km": 342.0,
+      "speed_t0_km_s": 7.70462,
+      "dt_minutes": 92.9,
+      "verdict": "PASS"
+    },
+    "stage_2a_coolprop_cryo_tanks": {
+      "engine": "CoolProp 8.1.0 (MIT)",
+      "lox": {
+        "temp_k": 90.0,
+        "press_bar": 3.0,
+        "boil_temp_k": 102.024,
+        "subcooling_margin_k": 12.024,
+        "density_kg_m3": 1142.55,
+        "required_mass_kg": 3600.0,
+        "tank_volume_m3": 3.151
+      },
+      "lch4": {
+        "temp_k": 111.0,
+        "press_bar": 3.0,
+        "boil_temp_k": 126.714,
+        "subcooling_margin_k": 15.714,
+        "density_kg_m3": 423.518,
+        "required_mass_kg": 1000.0,
+        "tank_volume_m3": 2.361
+      },
+      "verdict": "PASS",
+      "failure_reason": ""
+    },
+    "stage_2b_cantera_isru_sabatier": {
+      "engine": "Cantera 3.2.0 (GRI-3.0, BSD-3-Clause) + S.T.A.R. Aerospace-ISRU v0.1.0",
+      "reactor_temp_k": 623.15,
+      "reactor_press_bar": 5.0,
+      "cantera_eq_mole_fractions": {
+        "CH4": 0.30669,
+        "H2O": 0.61346,
+        "CO2": 0.01591
+      },
+      "cantera_reaction_enthalpy_kj_kg_mix": -3278.81,
+      "isru_stoichiometric": {
+        "target_ch4_kg_per_day": 1000.0,
+        "required_co2_kg_per_day": 2743.19,
+        "required_h2_kg_per_day": 502.65,
+        "byproduct_h2o_kg_per_day": 2245.84,
+        "mass_balance_rel_error": 1.401e-16
+      },
+      "verdict": "PASS"
+    },
+    "stage_2c_openmdao_launcher_opt": {
+      "engine": "NASA Glenn OpenMDAO 3.45.2 (SLSQP, Apache-2.0)",
+      "total_dv_mps": 9300.0,
+      "payload_kg": 15000.0,
+      "optimal_stage1_dv_frac": 0.4237,
+      "stage1_dv_mps": 3940.8,
+      "stage2_dv_mps": 5359.2,
+      "baseline_equal_split_glow_kg": 369537.4,
+      "optimized_glow_kg": 361003.2,
+      "mass_saved_kg": 8534.1,
+      "verdict": "PASS"
+    },
+    "stage_3_circuit_gate_ngspice": {
+      "engine": "S.T.A.R. Circuit Verification Gate v0.1.0 + ngspice-36 (wsl -e ngspice)",
+      "checks": [
+        {
+          "id": "bus_dc_bias",
+          "kind": "op_voltage",
+          "value": 27.72277227723,
+          "min": 27.0,
+          "max": 28.0,
+          "status": "PASS"
+        },
+        {
+          "id": "passband_gain",
+          "kind": "ac_gain_db_at",
+          "value": -0.09705990248126423,
+          "min": -0.5,
+          "max": 0.1,
+          "status": "PASS"
+        },
+        {
+          "id": "cutoff_bw",
+          "kind": "ac_bandwidth_3db_hz",
+          "value": 1009.8932080156613,
+          "min": 900.0,
+          "max": 1150.0,
+          "status": "PASS"
+        }
+      ],
+      "circuit_passport_seal": "17484b1b897472349f2a78fb4b723254d366ccc37f9c79ae098b5e49b2042783",
+      "verdict": "PASS"
+    },
+    "stage_4_fmi3_thermal_twin": {
+      "engine": "FMPy 0.3.32 (FMI 3.0 validated, BSD-2-Clause) + Stefan-Boltzmann RK4",
+      "fmi_version": "3.0",
+      "fmi_model_name": "StarOrbitalThermalTwin",
+      "fmi_variables_count": 5,
+      "peak_temp_exact_k": 290.0,
+      "min_temp_exact_k": 253.619,
+      "max_temp_limit_k": 335.0,
+      "max_surrogate_drift_k": 1.018,
+      "escalation_steps_triggered": 0,
+      "telemetry_points": 57,
+      "verdict": "PASS",
+      "telemetry_series_sha256": "e3c11a6486643499077adc443f1453217a432d919278ffcfd427efaae9c0047b"
+    }
+  },
+  "stage_hashes_sha256": {
+    "stage_1a_spice_orbit": "5b9915e1b6dd941d20948c37a6c97d26f6900ca4fb6fa6ed20b241637b776732",
+    "stage_1b_conjunction_sentinel": "e6d0a91d1efac7204c885530c4b7ca7dac1a49ee7e56ac019f25617ec0d2f553",
+    "stage_1c_sgp4_tle": "a98971de0b043c8bebfdce0f1c49204a620b5ba68e22f94693ee5fe0c3680246",
+    "stage_2a_coolprop_cryo_tanks": "70de4ac88b48df1e595b70ac6c7b4d759f8b863f3602df4bc3ea13d0ae0ef34c",
+    "stage_2b_cantera_isru_sabatier": "22808abacc4ff9a237e7f092ca5621d4e8e9f875b64a6d2462ea4f09721fbd53",
+    "stage_2c_openmdao_launcher_opt": "086c4c8d697f3b3686e836a8847da128ce1b95f6691cbb0ad089f0025e4fc6bd",
+    "stage_3_circuit_gate_ngspice": "25d62d35130ac594806b58998d19e1a354fb8ad9a4379e8186c93506b94d0ea8",
+    "stage_4_fmi3_thermal_twin": "902d65c79f25c3200842f7279cdbece0b0f4e6cc5641c32ecd6099aebc783955"
+  },
+  "passport_seal_sha256": "a79d1aff1b4b8fa727a9d36a902bb3866ad20370ef892d02f99c14adb6c7e6f0"
+}
