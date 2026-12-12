@@ -5,7 +5,7 @@
  "name": "star-mat3-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_mat3-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "461ddd084d4e09d246d4878622c9484f6de592663ffa8ebae830b6362f31ce41"
+     "checksumValue": "77199444303073f646d4adce1ff1de0f9ed8289d0bb357c694284f254fbfedde"
     }
    ]
   }

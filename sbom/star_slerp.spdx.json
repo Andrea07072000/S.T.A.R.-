@@ -5,7 +5,7 @@
  "name": "star-slerp-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_slerp-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "65a4b7504a7a488f0e5a744755cd543cf59faab2fbc412507fe50d88416f137b"
+     "checksumValue": "a71e4d8c911b56534ea9f0b62df2c6b4c6146f62f23edf7867c973d734e67258"
     }
    ]
   }

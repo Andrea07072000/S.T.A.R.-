@@ -1,6 +1,6 @@
 {
  "made_by": "gen/blender_emblem.py",
- "script_sha256": "01727e8091f0df1c1fe0836a5f2a80fe148562e8baf67720eb00173d7ee303c0",
+ "script_sha256": "717aa412a8aac855d4653eb3c607a238332ec8c9e4948edbaed949c404318a21",
  "blender": "Blender 4.5.9 LTS",
  "render": {
   "size": 1400,
@@ -8,20 +8,20 @@
  },
  "converted_on": "Windows",
  "files": {
-  "star-emblem-1400.webp": {
+  "star-emblem-v2-1400.webp": {
    "width": 1400,
-   "bytes": 75926,
-   "sha256": "cd3e9b504e555e65763663273ee54912b1bd898586c82c1d5f09a31fae8d34c4"
+   "bytes": 84108,
+   "sha256": "155b73aab6e3578ecbcdbf9ab1e394b7d017d925676652afa574bfdf658c2bae"
   },
-  "star-emblem-900.webp": {
+  "star-emblem-v2-900.webp": {
    "width": 900,
-   "bytes": 46598,
-   "sha256": "4b01f6620876090a2f92058d560add8147e59e6d7daa789682b0d32f61c64bc2"
+   "bytes": 50724,
+   "sha256": "b4818ef6168c6d414fc00335e09c6840259fca8f9d70099b3d6c2f2b0931cb4c"
   },
-  "star-emblem-600.webp": {
+  "star-emblem-v2-600.webp": {
    "width": 600,
-   "bytes": 28024,
-   "sha256": "ec8e43b9db65a0b3b1c7ee750385e931947cf0657bca248118899701bdfb2af9"
+   "bytes": 30878,
+   "sha256": "c6b33f7796a9fe2500408297fa500e6e4f2265f80019378a7d104ddd87965dba"
   }
  },
  "font": "Segoe UI Semibold (Windows system font), rendered to an image; no font file is distributed"

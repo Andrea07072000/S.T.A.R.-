@@ -19,7 +19,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "055a9be239fda455b85aa679c6448e2bd5cec2f2b93661e358258df14638519a"
+   "sha256": "dcebae73bf67695adacdbb79ef3b943a31e6f585cd1619df60201d717d927839"
   },
   {
    "file": "pdf/STAR-LEGAL-TERMS-EN.pdf",
@@ -33,7 +33,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "2a74d5c306a1b8061cc89dc537f0fdc515940350008886172de0738c8bb33cd7"
+   "sha256": "d08c2b4a257f17ee9c085e1bd1b855df99e3e9bf9ed4821b143944be6ef042da"
   },
   {
    "file": "pdf/STAR-LEGAL-PRIVACY-EN.pdf",
@@ -47,7 +47,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "72fc60e30a51ea98d099a1bf18ac4f4108353b7e232dba16afbd827fcc404472"
+   "sha256": "404eb92700efb01f58ddb1e1aebbec473308d4313a792909974245811a6ede61"
   },
   {
    "file": "pdf/STAR-LEGAL-COOKIES-EN.pdf",
@@ -61,7 +61,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "383c58b4384f6b77dd5dbba83761ad500b3197aa8a11fe6cccc203dd5661eafc"
+   "sha256": "37abdd2fd164b988ab8654c9d34f5b0cf2f30d1e23072aa9775946fa0e8d0597"
   },
   {
    "file": "pdf/STAR-LEGAL-EVIDENCE-EN.pdf",
@@ -75,7 +75,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "b1b8af550abc773a1aca179e8ed31cee8da900550ec60f751ac07334c3460c2b"
+   "sha256": "79698e30d0b13cb896526154379da42836e7dca5cca0869863a75f5fd3c117ab"
   },
   {
    "file": "pdf/STAR-LEGAL-SECURITY-EN.pdf",
@@ -89,7 +89,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "a2cc46979f45b3f1f5a49d8917f0fef15a5f13a0400132aff6650ab6285c0289"
+   "sha256": "cbd525730e28a4883ce1770feab6a81ac3c1c42592bd8107577446c84abed7cf"
   },
   {
    "file": "pdf/STAR-LEGAL-LICENSING-EN.pdf",
@@ -103,7 +103,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "2b9150172e4662e52fdccc3a7e5f42f20be553f9e51a515c5c125020ce6f07ee"
+   "sha256": "91cba24f8517b9ddfda326b488d3205480e1c716d85a23103d54de4ee6d7fd37"
   },
   {
    "file": "pdf/STAR-LEGAL-MARKS-EN.pdf",
@@ -117,7 +117,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "35b06763d6c6e0e953fc64beb81ba75da549a6e0133c3be760b35842cd8ef4d7"
+   "sha256": "f92570d33f25595a1d2f93d157979802cd377c780510f7022d6cf46b9459aec4"
   },
   {
    "file": "pdf/STAR-LEGAL-A11Y-EN.pdf",
@@ -131,7 +131,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "25475e033914392e614c368be4c0f16de6703d650f089d0e76ff2622da067f07"
+   "sha256": "36dfdf77199629ee0ccf181ff28902365840b23d1213f2dbfa7c7522efba8bb0"
   },
   {
    "file": "pdf/STAR-LEGAL-INFRA-EN.pdf",
@@ -145,7 +145,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "3575db1d77bbadb6633996328b8648bbf5aa889e1b5d34ca6f2491439320aecd"
+   "sha256": "b861640188490322179a78ad628048aa3e084d4be0f50c971fa0ffe816a65524"
   },
   {
    "file": "pdf/STAR-LEGAL-AI-EN.pdf",
@@ -159,7 +159,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "86b7e0fdd66f26f828c2c584ec952e3e8f4789b82b48a39962c446513376c0ea"
+   "sha256": "8b53e94e5a38d65d284ac16b78dd13925000bf08c9a00a24247d1e022a2d07af"
   },
   {
    "file": "pdf/STAR-LEGAL-SPACE-EN.pdf",
@@ -173,7 +173,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8ddc5bfe01986431c2413bdbd8f169551f32a9177334813113f7c3187b3324f2"
+   "sha256": "26e72b1ce5bca1421bc242ea2153af587d6ab90bc2ad273f36d523d4e13b1048"
   },
   {
    "file": "pdf/STAR-LEGAL-CONTRIB-EN.pdf",
@@ -187,7 +187,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "5cbef741d35ad0dbdfbe62720b5a366aa0f4f3009663f956d2c28e5e20b3ac6f"
+   "sha256": "46ebb9d540950fbef9c1568aec4a257dafade8e6ff756315941dfdddf3881509"
   },
   {
    "file": "pdf/STAR-LEGAL-AUP-EN.pdf",
@@ -201,7 +201,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "f89a28b5cc3407b976f16a3b8c3c81d304f6089cf889635069525ecbe039879d"
+   "sha256": "5070ec506027c03c9cf18a0ad014cd8b9b02e7f17eb5b8909b53da8969233ec3"
   },
   {
    "file": "pdf/STAR-LEGAL-MINORS-EN.pdf",
@@ -215,7 +215,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "4f7801582176fc03490a5d883dcf4b86424c6b3fcf4d7ac80b32ba60a691e429"
+   "sha256": "9d4f0faa3391fedfbdd69cdd03558e139945f3ad4629dc0e638ceab636524f11"
   },
   {
    "file": "pdf/STAR-LEGAL-BILLING-EN.pdf",
@@ -229,7 +229,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "0a66bbe8fa3c1498a80202f636567fb131f8ff05d9d015ab6b0d92818ab68c4c"
+   "sha256": "405b1431bf5d21cb53b9e376d7018bf384039ad54f672a2ba438ce8a54cbed8b"
   },
   {
    "file": "pdf/STAR-LEGAL-CONSUMERS-EN.pdf",
@@ -243,7 +243,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "fd85245543181bec4f29ffdb59b417610d57eeac9644410bc58595bd8c232499"
+   "sha256": "21972b2f6d707044c5284bf59e749329204ca5b5ddec06cc352c75a79db7578a"
   },
   {
    "file": "pdf/STAR-LEGAL-REQUESTS-EN.pdf",
@@ -257,7 +257,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "e60a486a2821556f240e97743d9b852a9c5a0ac7906caabb68771017dfb9a234"
+   "sha256": "7fa673b753bde3d08200635d7b9b0eceeb83606b2211cd0f240f5ea43ef59988"
   },
   {
    "file": "pdf/STAR-LEGAL-BREACH-EN.pdf",
@@ -271,7 +271,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "f435d0e50146afdac7cee481b2b1d89ff35d79e162c15aa080313fa236378b29"
+   "sha256": "43af7159bfa5353c336508890e33e95726afde2378647d048b521083641ee8cd"
   },
   {
    "file": "pdf/STAR-LEGAL-RECORD-EN.pdf",
@@ -285,7 +285,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "02e5468016a25864c6f4c37e0e3fbb745b676e0f4ae3759541ec525b925824f5"
+   "sha256": "56539c4d84e679f0b1b3d11c9efc4bae399b3a7443a086c9572397dcd85c6119"
   },
   {
    "file": "pdf/STAR-LEGAL-LICENCES-EN.pdf",
@@ -297,7 +297,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 2,
-   "sha256": "d9ae1a2457443d50c451f5189f546276108dfaf853a29cd1adbf04e3e48df5ad"
+   "sha256": "4a82e2cead9237368d1fc12c13e0740f8558220e1a8e6ba061de95d640940edf"
   },
   {
    "file": "pdf/STAR-LEGAL-PERMISSIONS-EN.pdf",
@@ -309,7 +309,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "5aaa2b3cebfe468f881cd01951d4c68185daa4943602650ff69c5cf7104f4eac"
+   "sha256": "d815384517707269c3b1fe9f4890c1cfb9d6a6ff576a6321b00eeb951f9b8412"
   },
   {
    "file": "pdf/STAR-LEGAL-HISTORY-EN.pdf",
@@ -321,7 +321,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "ffe8ed45f54321107581c817cc5914ef24928f6797f5669fb0163c4fa73b77fd"
+   "sha256": "c9b4ed174da7d13b3a18d4f7aa8117557abc9f2a8cb3845cef60e11c94aed1ad"
   },
   {
    "file": "pdf/STAR-LEGAL-MATRIX-EN.pdf",
@@ -333,7 +333,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 10,
-   "sha256": "f008bf51b3dcdb707b981c4bb10ec5b43760b810a21faee3e30b3057a1c5978f"
+   "sha256": "ff0364395fb0c9fc3377c743d45d0978f18bf408fb9be9a5b96e4f80241848e5"
   },
   {
    "file": "pdf/STAR-LEGAL-FORMS-EN.pdf",
@@ -345,7 +345,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 10,
-   "sha256": "0d99ec02cc2106a4eba7175c7333eb05e6c87c5de5e0791a08d6d5a83bde075a"
+   "sha256": "3b367b25b566311283b9f84c5459d988ba23143bc1bd1d5f459e33ce9c28bb0b"
   },
   {
    "file": "pdf/STAR-LEGAL-PACKAGES-EN.pdf",
@@ -357,7 +357,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "cf35121a6f4412d60fb0ae0cdd28fc040498097186e0ddd428d784cf853e8cef"
+   "sha256": "d522204580a49c413e1725b10201721fc76ec688cae266071236894770948efb"
   },
   {
    "file": "pdf/packages/STAR-PKG-CONJUNCTION-SCREEN-SGP4-EN.pdf",
@@ -369,7 +369,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6d6db8864a56a17a1df84fbe8dc75f91d1b8aa27c3530f952b98e7ada75ab5a7"
+   "sha256": "ffcbfe502edfa0e7eec52f1fae34d8b2856d7696226214219753ad1aa0aae4f5"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ALBERS-EN.pdf",
@@ -381,7 +381,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "42811890b614b0802c075904bab3e1bd04409e4825656854ecbccac01799306c"
+   "sha256": "d3c852ebceadcdffc9560f336f6c8d10441662a8164c80ca27f1f7794cc9f8eb"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ANOMALY-EN.pdf",
@@ -393,7 +393,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1f8c21ed26eb2b8f24659f56fd92c9bf49fdebe982c11b47780fd5e66bead1d5"
+   "sha256": "99a8fe66b12b6998cdd69df4e1c697dc351c79dade4b0bf776bf9dbdfac437b9"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ATMOSPHERE-EN.pdf",
@@ -405,7 +405,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "7a39bfe7843f74933a647158c1eede827e577dae83cd8cda092d36df12207d55"
+   "sha256": "7ffc06be95038016772da3b347323ae8566cf2baba6f78a07d2bcb8dc4886e6c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-AUDIT-EN.pdf",
@@ -417,7 +417,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "060db5f1dd5fe365b63f93dc2e3f9039aa25290e035666e93e2992fbfa027d9f"
+   "sha256": "5462b97101bc9dd42431ef3a9d8af4a8ff5a3fe4461ef0a926f6cb29289bb54c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CALENDAR-EN.pdf",
@@ -429,7 +429,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "18555bb4e4b55ae1448852cb541e6721c04ad6c292d310847dd509182f670ba7"
+   "sha256": "de1777cb1047d15be2582566bf1f883a677e6638fa5c04965439eda368bcc49f"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CDM-EN.pdf",
@@ -441,7 +441,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6ead0ee16d3cb22a7b81796ef51269da9085d1ca1b06c11bf37bb4c1e295f775"
+   "sha256": "68f8c3756c341a288611b7b550f9ddcacbae2e23325f27440a6a35a97aa4e354"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CHEBYSHEV-EN.pdf",
@@ -453,7 +453,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "af928fb3e8f2dfb6cf2dde42f6d170a6ffa807ba565e1b066e7fae6eefe7cd03"
+   "sha256": "2cb6ed5f960d4274396f465eba9ba4de888d2798c5236d8d9debe2945ae8e683"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-COORDS-EN.pdf",
@@ -465,7 +465,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "dae534fcfd0ef9fc98d715e719ed58957457ecf02c835c0a922a8184410f791f"
+   "sha256": "efa14433d1476f255969fcadb2289ffad318f6a6d461a9d4f17014a1d0257f4d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-COVERAGE-EN.pdf",
@@ -477,7 +477,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "9318828f8f31e6fa849e2c233570e17f29dc8aaccebf39a82e73021da737d3f5"
+   "sha256": "324c43c6d0623e502753a23462b86b6c58da96f66e873f97a0af8b891ae81fe6"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CRC-EN.pdf",
@@ -489,7 +489,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "5447b19661ce2bae7641ad00117c5e7bbad5ac23bead418c7d07358375245ab6"
+   "sha256": "2878d7b6ec5699c3a1530220dea62aa1b80d98f37849e22814804978a2fbe853"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CROSSCHECK-EN.pdf",
@@ -501,7 +501,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "df4d86c2c6de382d9d0f60b43fb74d803fb4b60bdaabf05c75a4cd220d6eaad3"
+   "sha256": "53dc9da8b6e362de66a7c8364f430bfa6cdae3926a1c3e86a8c44865a49c3a5a"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CW-EN.pdf",
@@ -513,7 +513,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "bc78da341056a1cb62623bcf6ea5f2ceead507ec13f75f80e69ed52e38a13ac9"
+   "sha256": "9020b10ee4b39cbffd9c713eeb3239925b4495f88912e4c02496b86a6c9644e2"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-DOPPLER-EN.pdf",
@@ -525,7 +525,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1d8a613212d7ca9f275df9854713f1f55b35e536d7723e18ca46ba26b3185110"
+   "sha256": "782a75622f19e7f59998e06820c8236d2daf5d2409c0979b049085c7a0698b75"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ECLIPTIC-EN.pdf",
@@ -537,7 +537,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6bee849bbf5e61ebda71a700c3362d6442c4bd823af5dae004ab07b84092be4c"
+   "sha256": "25cf1f300179cfebb48c5603d3024b0fbc64bdc49603368b92241888b4acd5f1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ELEMENTS-EN.pdf",
@@ -549,7 +549,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "43083f9a5a1e2a03fb73bf411efa4c514a8e0efe2c8d30e540bf2905be4ef8da"
+   "sha256": "8f8b79c5271826dac9cc1f3e5071ddd1d3af6605eb3a379d54b0497020de35b4"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ELLIPSOID-EN.pdf",
@@ -561,7 +561,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4ec9468992877948eab18c52bd5cdf0bf93e2196cd205ef904c6f6885fc0fb17"
+   "sha256": "1cdb728240314e766f2313a5a84fe636e24b25a7826265ea2af5f04da1d4347e"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-EPOCH-EN.pdf",
@@ -573,7 +573,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8b99f60036ec88916e4be4424e8227e6e6f1f4b5c83bf67ef1bab2576504110f"
+   "sha256": "5262107694f811aa78bfeb5a61be9ec3a63248679c6be021736e14795ddf6186"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ERA-EN.pdf",
@@ -585,7 +585,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "2de8fd590ec7f77f2c3e0fd39a3d1a1bfe53d6ec6cc734de0c3f8651b154fddb"
+   "sha256": "029c16446f3e49219190bb6c7f6a1a65b2d36a8284fbd6da02e208dcedef5ca6"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-EULER-EN.pdf",
@@ -597,7 +597,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "7cd0505933505e973379bcd8eedb66e44d60a7aa38f8bd3b2dabb83387ea52ed"
+   "sha256": "e7e98abf3a12baf8f285bc952f755fcd5d395b6c5ed715fcc1a97b845fa1348a"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GALACTIC-EN.pdf",
@@ -609,7 +609,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0ab108027a659badea3ae0b845d0d75103553aa680d1f9313f824fe9dcc82324"
+   "sha256": "f95d83020be5f10e14f8e5023d2f14003c5a5d0abf60e3b5cf5e3ecf2f1f8c04"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GASDYNAMICS-EN.pdf",
@@ -621,7 +621,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "7c4e1c356c367fa5aed61d538de1119099accee558e800d1393128c1aa792687"
+   "sha256": "cf55352a9a44b2d660ce00e8e0ec9fbbba2ce45abd673baa84c788b7b4544814"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GEODESIC-EN.pdf",
@@ -633,7 +633,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "a7f8b63a1287d781d68edb2087ecb2f002f2e381307a5d6c980beb1fcd6f86ee"
+   "sha256": "0eb7016e89bf8fb94535d26acefb832ae46e98d260c631e74d75c996ef199276"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GEODESY-EN.pdf",
@@ -645,7 +645,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "2e49f742dc66b6d86f43c9ece3237980bcffff053e3537f1fdfe4e3a263a5e61"
+   "sha256": "e003a2415ca735fb9b53ba6937d39ef44c69a208a99971e6b773e0fe512a653b"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-HORIZON-EN.pdf",
@@ -657,7 +657,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "c32c19c59ea772bbe1fc0886aaef7a5246a17e2d5a7167a7d5235bfda72dd246"
+   "sha256": "a8e188b27684a0c387382e0e356dc4630cd4e6362d278aea3390c82955dd4336"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-INTERP-EN.pdf",
@@ -669,7 +669,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "a83a5e3a6b40cd37859e879739298b2bc332a07698de1b68ba3ef64b7b45fbb2"
+   "sha256": "9a3304ea7c7ace467d9fba40bfcf784ed59e5c0a83a850e8e50132b4d2a5f9af"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-IOD-EN.pdf",
@@ -681,7 +681,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0ca6bfb89f3d57f0156a0636963839342682315b5ea11e6fc72e68a017cfd6d8"
+   "sha256": "b690a00294f4cb138419d56c89ca90f40a14f8638176f78a6d2ce421a5974243"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-J2-EN.pdf",
@@ -693,7 +693,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "eb71d37a638694c97a8c9b08946f2fe436e129a5da3d60f5308712372c8b44ae"
+   "sha256": "d648e7b3d6bb32aad495209eb296d86a7ba6d82d170be2a41d321dcf35d45f52"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-KEPLER-EN.pdf",
@@ -705,7 +705,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "034dbb09d45fdc05a21f3f644ae2b6ebf536f71a47700c1bb0d4ba65169f3cb3"
+   "sha256": "617927646150d9c80086e85771b685d6a332082d85a9048fb0a7a04552987e97"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LAMBERT-EN.pdf",
@@ -717,7 +717,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "04314a56f6fda1b03aceb61bb70facdb49c30da68eb20ced25cd1737c86788bb"
+   "sha256": "b4a4eb0b1a402ccd007e6de693d1c11bbc2bd5ebe66cc94ed39f85794ccdd8f2"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LCC-EN.pdf",
@@ -729,7 +729,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "e7324abda6b31d89ff8ca5990b296517b28c64a4cf7858df488baf78334ef0e7"
+   "sha256": "5b93fb27841c577c4ec7dc2dc8588a8785f4bcf0688cf5ab76dc4942e11151fe"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LINEFIT-EN.pdf",
@@ -741,7 +741,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "99a68da57ebbde43d3c28ed5cd02f52e0e77edb64034b7576e7c8ae1d1dda2ec"
+   "sha256": "6ec43d0d958568d189b894c6740e0ea4aaf772b4400d227377e09cc595a4a0b6"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LINSOLVE-EN.pdf",
@@ -753,7 +753,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8927bad11ab8b20e1c1cebfa902a45e40b9699ded6c4a41d8723bcfc1c33a00c"
+   "sha256": "3d08f32319ba11becb100ebf179194a50bbf28eb0abe24db310366023ebbcdef"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MANEUVER-EN.pdf",
@@ -765,7 +765,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "d224aba25212be57001fa5caaf1ee8f25cb3de3c880436089ed0d5f747e3fa7c"
+   "sha256": "485f7430a67dcd4070358fa1c2e86b4ce31a438e77cbc2292787eb8ec589160d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MAT3-EN.pdf",
@@ -777,7 +777,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "44f8b969e4968eb2bc98eb07aec72ed354fb488619b73c5beedd7a82c38279b1"
+   "sha256": "ac33a6ad505958ea314a2e20c049183e064ea7cdd2d6648a51df8461530ed658"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MERCATOR-EN.pdf",
@@ -789,7 +789,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "7ec84c777e88305a78bc0caadf89a01a5249ac1f513b1caf0c41efadfd3cbc35"
+   "sha256": "ef7aed9a18f9dfa069b40358c7fd8481fba98732647a6fba6f38a1611f9a789f"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MOON-EN.pdf",
@@ -801,7 +801,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "9d2a510d8c8c80f11555c52ff8d15d3d25ce2f3345718152b1b3dbf90fe1f413"
+   "sha256": "ac4a149b2e3b766f5323aac97a000f233e6fc663956309d78212b7e890af45f9"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MRP-EN.pdf",
@@ -813,7 +813,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "b23933ad1f491c8d9275430faf6de6462064c8079cac267a99c199876e81f5ed"
+   "sha256": "2c8a072f320b49eb918d46ae0b549862a18fa66f7cf246697bae20d6eea900e9"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ORBIT-EN.pdf",
@@ -825,7 +825,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "f3296ae7ff090dc75a52a92da5f21e1a1dd330de14f6125e1688e043af7f9148"
+   "sha256": "0939929c9ec8612cd8c43c4ac3a401c44fbed59a1a84d754e069f6df2c1f61e3"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-POLAR-EN.pdf",
@@ -837,7 +837,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "2c5423182b58c8951369de4a950e8eaccacba4012436a3794fb5e55aacae9c13"
+   "sha256": "de5a33d0298bc294ac3c8565c3389dca7e3d8411996b1f4fe94c5f9f461c5ffd"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-POLY-EN.pdf",
@@ -849,7 +849,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "3ee75a17f8b26732912bb6ca1a68b129ab007c7be99d86cf294ef26b85925d05"
+   "sha256": "bcba9293529435f01c16061cc3043c24bf03a1ba42683f63beeb724e223142e1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-POLYFIT-EN.pdf",
@@ -861,7 +861,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "c54ddedd687cdafb40e74a5176ea78d207e61073bbde1ce126559ba44238e328"
+   "sha256": "da285482ef97ff42ef48f505740fc2cfa4b793ac48b3e1bdae0b4a8d895dd1fe"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-PRECESSION-EN.pdf",
@@ -873,7 +873,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "90a81d3465305d0e64b2660a573453de7bc6cd882743e11e4953cc873eaa2396"
+   "sha256": "f3cb61e27cdaebf2dcdd61c1f5104c9540e03a4fdc3695e211be1138036a2d4a"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-QUADRATURE-EN.pdf",
@@ -885,7 +885,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "84ac4494b0b9c6256b2813a7522c2974425d82e297802e13ffefcac13e2dccc2"
+   "sha256": "821e5e3e44d82d6d7a3defaee48ad61d51d1e9df86ca02d0de3fd2ca4c25ba52"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-QUANTILE-EN.pdf",
@@ -897,7 +897,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "ef2ce15fc64ce95f83bc2897943e22e4df5f32687267f12083d9ffb802854711"
+   "sha256": "376dd3681125ecc692859fc02fac4f905f32227668bc09996744a8937760d9c4"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-QUATERNION-EN.pdf",
@@ -909,7 +909,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "2f59e50f1648b84fed90f2a084c19344c6d13b661b84a9db63999a825056f616"
+   "sha256": "956a460aa1b81198bcfc144a08f73eb6867b7781990815527ab867c08d1cbefb"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ROOTFIND-EN.pdf",
@@ -921,7 +921,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "a0a3d7b3f1a82a1d57cd2927aa498e8d12581d2d282e039f4e2e8eb28131fc74"
+   "sha256": "364fe73f974e327e4707a25017cf3478c84d7083e71c229f724048d64f44fa05"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ROTFRAME-EN.pdf",
@@ -933,7 +933,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6f3333b5789980420d1fc8b013506c1aed9c7ef9f5e8198a177ba6a7f99ce898"
+   "sha256": "4a7ef6987140be863ed87b0240926473668937b2a4baf18baffe81f2b71d235c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SEXAGESIMAL-EN.pdf",
@@ -945,7 +945,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8ceebe2b147604a211ffe0dda30cd60d4818154baf36d4ec553e929459fdb903"
+   "sha256": "035932d271651af4fffb5e86ff45b3321bae0e72a8387060e4eb6d5c2c3954ae"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SIDEREAL-EN.pdf",
@@ -957,7 +957,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "99c89b77c93fef9911fa64afe5aff07e16c91b37df624015dcee877d30ec887b"
+   "sha256": "3697043d7434dda52b15c73becd8fe84880754d76e50d25e445f8e11344c3cd7"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SIGMA-EN.pdf",
@@ -969,7 +969,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "31a364468ccc290653257c45698430dd27eb690a884b8157e0c10b33166b90b8"
+   "sha256": "fd2f9c3db0052430950880962b09fc4aadea5f26d79d05d320d2c1279052c755"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SLERP-EN.pdf",
@@ -981,7 +981,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "45d5746d61f5ae0fc1a1d56a4de3635684731ab4fc1627ee251fb5d8166204ca"
+   "sha256": "182479ee33fea84bd379612c286d9db6f578780162b1e1e1bcdddc9aa2563f0d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SPACEPACKET-EN.pdf",
@@ -993,7 +993,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "563c6994ec59bb87706660118986fb7ff6210c2f111f12ece8cd7953281dca69"
+   "sha256": "c7623451bbac13fb79363599d12fef6e7969455fe547ec5acc0350c364e50758"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SPHERE-EN.pdf",
@@ -1005,7 +1005,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "13a225645a730be573edd43702e631f96562ad5ce10fe6a91d369fb5ec1c459d"
+   "sha256": "af8d75c086c09d123226c3258868b619c00c7b1c404c52d953408abd22f98dda"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SPLINE-EN.pdf",
@@ -1017,7 +1017,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0c3234480d610463c16465e19760f7ce80c02408313d49d1192b46aaa756cf9b"
+   "sha256": "4ea220a94cd0f71116ee3e7d4a32a9b1c91c1db08e848e8fc7b0e44fdc3f0d95"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-STATS-EN.pdf",
@@ -1029,7 +1029,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "ebf81bedbf1f33633239ef9223345f5f2a7971c1f9d8f5ef72248a91185e2841"
+   "sha256": "b3d048111179b8b56da8ff0efc6bb2b72b93e10f6e08aadbb7c3883905c68822"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SUN-EN.pdf",
@@ -1041,7 +1041,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "c43b130b523652ad39bd9b24e56fcfc5b98bea31b2e2fb0e1c52056d7ae464bd"
+   "sha256": "b596bde2dbead53043ac13f28728e69f0d2dd8594a77555bde7160cb847afcbc"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TABINT-EN.pdf",
@@ -1053,7 +1053,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4b3da6b2bf9825f672007e15311d392fffbf2f0b4ec58c063fcf7bd088afe48c"
+   "sha256": "5b9bb970cd13fc85edea993b46cbe96722ced460cfc82cd8f410c7baf8ced4b3"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TDB-EN.pdf",
@@ -1065,7 +1065,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "44d240dfafb71b7ad5e1e86ab8a489ef5c162e7fbcec85a6a3308d018dd16841"
+   "sha256": "df40ae8386aeaf877ecb78731ad6a5d5dd068c371052ffb524213f260c0faa26"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TELEMETRY-EN.pdf",
@@ -1077,7 +1077,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "dd333f8a87bdd869fa08437f5edd4ce82862cae235e9dcf91eda70f1de6ca5f4"
+   "sha256": "4d22b69d17cdcf23229b67455d1a09ed6f14967710ec9a78ee9327e1efd9dc8c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TELEMETRY-C-EN.pdf",
@@ -1089,7 +1089,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "35217c0da6875cb1affd5f079375483a44f06a4d3a6cfd5b66582dee75f60ad7"
+   "sha256": "87ed1ea4a4a06590146d1d509ba813f9ae194ff7999d6d7050f7a1ef678fbb99"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TIMECODE-EN.pdf",
@@ -1101,7 +1101,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0855b4eaecf1e1fccc1b40dc7fa4d4420ff5ed24b46bc0158316d2c33eff692d"
+   "sha256": "c2ff53a9786f7e6185e612463712f0181ec9c789d53638c9f2352d60b885acc5"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TLE-EN.pdf",
@@ -1113,7 +1113,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "7f4306086d0f1282966363a610d7185e08eeda01a038eddea3604220d3760774"
+   "sha256": "be76abcb750ec08ed53cede961e473bbdec37588624ca80702895118cc4a812e"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TOPO-EN.pdf",
@@ -1125,7 +1125,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "06a9a73eaa958c992100dd402be41058d6d6f7e39c527d54119028252b1119dd"
+   "sha256": "e8851c4de1e1215821e04c4ed0760690f8db1cc8fef083fb9bc72954f5d49866"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TWOBODY-EN.pdf",
@@ -1137,7 +1137,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1eeb783531a3f34842fb0d12d209f647f5c1e00c8f557d654310a1ae7996449f"
+   "sha256": "b56cc69cfddf7ebab62cfb2eba23a42503a33f3f2e5f44a896b92f6bcb276789"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-UNITS-EN.pdf",
@@ -1149,7 +1149,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "861d9e08df76d57871f03550becfacd4ea509f61d15aa12dcd4d6aee3b56c2be"
+   "sha256": "b3f558bf7c209eb1a3bce440f043f76495d8f0983734fcc5d10cb94fcfdd6f59"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-UTM-EN.pdf",
@@ -1161,7 +1161,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "5a3d9f3ed71e3226c18900d4c461f77fc788dfd0f2d7c143663e388d4d9f3ec3"
+   "sha256": "b3340e30fa3e73bcaedde1d9fefa731daae543e4639a1fcb5de9fd1f91930967"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-VEC3-EN.pdf",
@@ -1173,7 +1173,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "35af0efb3f1c1494d412d9399d9e6a563c087e9ce113bc1603a6b2678b2f99cc"
+   "sha256": "34dea0fd80bdf35d72d7c9d765734ee1163d6ddc07142702ff08750633438f4c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-WAHBA-EN.pdf",
@@ -1185,7 +1185,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "bc1f66dc0019d1bba4da4b869a1211f035c39cc5162f75fe699133869db5a6e8"
+   "sha256": "393d59a0630afd0f350fe1e2772156f2f1e519669ce5c022aa7a4a1f0975f078"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-WRAP-EN.pdf",
@@ -1197,7 +1197,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "bef0d68cad8a1466fb64ba442bf57fbee9265c11d4c406475ed64b5c0b62d73f"
+   "sha256": "96717bc7450d779c6aae4d22c1cb054293d87007a6f4c3615a556a5415ab0a70"
   },
   {
    "file": "pdf/forms/STAR-FORM-GDPR-EN.pdf",
@@ -1209,7 +1209,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "3194aafd5f9a7eecfcc921f5b4f7f284b878653b2d17c22d045c74c96aa5737a"
+   "sha256": "389c5c8136f4900a23de98fc3c7fc8d3a45cfa4bc2d5055ba8f3b126e9585c4b"
   },
   {
    "file": "pdf/forms/STAR-FORM-VULNERABILITY-EN.pdf",
@@ -1221,7 +1221,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "682cf3e6a1c92c186a9dc18eab3b5068577bb34c1fbbb37d4655289e7abece27"
+   "sha256": "242d8fa57d87e8769b65c1265a177329c5138f7a4af771c503cb5d9c029c3fa6"
   },
   {
    "file": "pdf/forms/STAR-FORM-ASSESSMENT-EN.pdf",
@@ -1233,7 +1233,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "b44bbdde205caa3d208779201c079899faced08fc72301305c5673182f823a3d"
+   "sha256": "bd6844a3a814505d8f719fa0f08d8eab2e5c66a807f94baec45f0d8e9e191918"
   },
   {
    "file": "pdf/forms/STAR-FORM-NDA-EN.pdf",
@@ -1245,7 +1245,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "103beed0ec7f47a28d9f5f3130d76f169f5462e9d2141e8cf7ab5124d053b97c"
+   "sha256": "2402d2e0ec94b22ed4ef4585496c9b34e7696117600f2987f1ecbc009217c7fe"
   },
   {
    "file": "pdf/forms/STAR-FORM-END-USE-EN.pdf",
@@ -1257,7 +1257,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "76f8287daa479680207efea1db70ebfcf7f39f810fd1ed80d55b8c80e075ff54"
+   "sha256": "ef2174261a038b669d3b035ee3ff52c7f09fedfcd22f4f2fd001b5ce72438c74"
   },
   {
    "file": "pdf/forms/STAR-FORM-BILLING-DETAILS-EN.pdf",
@@ -1269,7 +1269,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "ff66fffcccf0adfe3a05b0ca2da6aae651b5a38205b4575708f4bbbe13f53065"
+   "sha256": "2c8c670bd3ecf3819dc470ef7ad7620b09d4289ca8d8afb6a9e814518d47ebf3"
   },
   {
    "file": "pdf/forms/STAR-FORM-ORDER-EN.pdf",
@@ -1281,7 +1281,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "df3932bf8f259e1606647284518ecfd40575d566fbff22da5d26e97eea8528d1"
+   "sha256": "9651f79a79dc6250b5e5033994e20d76a1789ea8b588dcd3335d9f10417ec567"
   },
   {
    "file": "pdf/forms/STAR-FORM-CLA-INDIVIDUAL-EN.pdf",
@@ -1293,7 +1293,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "307196d76d86a3407abab5c65fb3678a31ea08c47797898ef90e7dd97f32866e"
+   "sha256": "15ff560f3e4463a8fc688ec6796fd42f3b3eba4d858922c9ba40d73328e294e1"
   },
   {
    "file": "pdf/forms/STAR-FORM-CLA-CORPORATE-EN.pdf",
@@ -1305,7 +1305,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "7aa166c6ff910a063ea8a55fd9de04045083d90cf75b691096652fc2881e5b64"
+   "sha256": "527f39bcefff639d57e13dd5841c708964c97c95b29e07740d39bdb6cb34d43c"
   },
   {
    "file": "pdf/STAR-LEGAL-NOTICE-IT.pdf",
@@ -1319,7 +1319,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "54cb1b1276d12cb8f5b1b8d4605e33cac138cc1e8ed399078e23ff2683b0abda"
+   "sha256": "44a617e18fb3c663d69598c7ad887b2ba0fc884ea6ce8c07f70f20c526c6b422"
   },
   {
    "file": "pdf/STAR-LEGAL-TERMS-IT.pdf",
@@ -1333,7 +1333,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "98e04b3e8fbf82faa81075debc09142a4ca861f0d7370855cbf2f8b096f940c6"
+   "sha256": "cd28f9e30fc2124b92d8831703783ec3e343f69911996920f57b8a06af85d4e3"
   },
   {
    "file": "pdf/STAR-LEGAL-PRIVACY-IT.pdf",
@@ -1347,7 +1347,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "cecbeffdb1a0bc40b46cfc91520121fd10cbccecab5279fb219ed72ee38be5c5"
+   "sha256": "6bfc1c1d868f22361fa28c881070e856622ab9271f34d64fcc43bae066939816"
   },
   {
    "file": "pdf/STAR-LEGAL-COOKIES-IT.pdf",
@@ -1361,7 +1361,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0754cd580b7a74fc5b34ef7bdaa11568da99ac63c2637fada9c9cc57895e5015"
+   "sha256": "bc849ea51fb272c75728410a06cc8793beebd1de285f587a9b20f6b163fbcb8f"
   },
   {
    "file": "pdf/STAR-LEGAL-EVIDENCE-IT.pdf",
@@ -1375,7 +1375,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "aa11c9c4de26644493f6ad97bd06fe96354e397a6c30f8b63cb93a64ce2b1db5"
+   "sha256": "20660473a0becb5b291b18547608d88a44bc794436bde6217271de6ab1a07d67"
   },
   {
    "file": "pdf/STAR-LEGAL-SECURITY-IT.pdf",
@@ -1389,7 +1389,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "c29cd9c3c2ddaeee1ecd7881fd0b22eebdc7cc6c5d0504c5a1a715b86c33704b"
+   "sha256": "84aea06a8ac36afa5572d27a03abea390db5ac1018680778ba157e7324c70ec9"
   },
   {
    "file": "pdf/STAR-LEGAL-LICENSING-IT.pdf",
@@ -1403,7 +1403,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8421fe93cb4509c923183ad85f71b4a7fcc2f33bf65974a86809a7d20fb08443"
+   "sha256": "ec6c4b98a9890017cab9bed52589240f316941494e057b812401499e1b2726a0"
   },
   {
    "file": "pdf/STAR-LEGAL-MARKS-IT.pdf",
@@ -1417,7 +1417,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "e724b4d8340edc54239b2a9cd8fd8a455d868b483776e77f8dae952e9198b075"
+   "sha256": "cc076688cb2b81c782056495b467cfd7636f38f1a48d46e63e62b5c81b4ada45"
   },
   {
    "file": "pdf/STAR-LEGAL-A11Y-IT.pdf",
@@ -1431,7 +1431,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0bf00535cdf685a6a4018411c1b2ae6a2c1fa888646a837001cd570e9e601684"
+   "sha256": "9d594b76b59a735213f0e6d18b24dafc578dbd8dfbcb609cc0304a89d35aa31e"
   },
   {
    "file": "pdf/STAR-LEGAL-INFRA-IT.pdf",
@@ -1445,7 +1445,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "a4742558bb85bc5c1b582953e7e4b9031903cacdc6de9c5d74209c654ce47b7f"
+   "sha256": "9d343511936dfe503977aff5f8e6b8b3dd5dcda67e476cd450d5d161507eae9c"
   },
   {
    "file": "pdf/STAR-LEGAL-AI-IT.pdf",
@@ -1459,7 +1459,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "d0e8a309b45e1059663e47429c03861888008cec7c6e91168eb0a6b3b7a349c8"
+   "sha256": "7783a53ef166bb888c5d6b0fcb39a5c779f4f6066391f066a36a0a5988fe3947"
   },
   {
    "file": "pdf/STAR-LEGAL-SPACE-IT.pdf",
@@ -1473,7 +1473,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "b0a3f1ffd08a5e376b8bfcf47eb656038d2e457c21fc318b435f1905f33b91c3"
+   "sha256": "01910ef9c801f5c4cc2fbdd21e4896639cce1f9ae0907dfd8e2c8834f347f336"
   },
   {
    "file": "pdf/STAR-LEGAL-CONTRIB-IT.pdf",
@@ -1487,7 +1487,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4cb71dc639ed8b3e1064c2957186883660e63bd13b123b961fc0c8e27492543c"
+   "sha256": "01dcc62651fd2b3c0a18f3fe9c3e152675b92e51f6bb4117a3df5168a9d3acbf"
   },
   {
    "file": "pdf/STAR-LEGAL-AUP-IT.pdf",
@@ -1501,7 +1501,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "73ab624a059c70e3c9d6da4f5c34c26648e74080175d725eeff7b0b9b510ae73"
+   "sha256": "f3bcb37038e4495fff834aade9d31f55ef2a8b608d545b51ecd561123522c9ba"
   },
   {
    "file": "pdf/STAR-LEGAL-MINORS-IT.pdf",
@@ -1515,7 +1515,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "0cf07c6380ea4ff66fa67fd8b0309763417b20f56924db8d3fbe569523e0e474"
+   "sha256": "b46e0df377ab941dd3bf640a7478bf371687a0120431a39aee336498089024f6"
   },
   {
    "file": "pdf/STAR-LEGAL-BILLING-IT.pdf",
@@ -1529,7 +1529,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "0ab26a36f111cde9816368242fb3810a5546ac026a7123922233465c243e1d5f"
+   "sha256": "e024f4a9d6b6cb534960dba007ca0374618ca4209f2a33fcffdbefe60f3a00fa"
   },
   {
    "file": "pdf/STAR-LEGAL-CONSUMERS-IT.pdf",
@@ -1543,7 +1543,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "a0170a9f8730c64750012f40326d2b0fe1f1dcd48493910eb5af5ab14acefa6a"
+   "sha256": "0865fdd11151178efc10eb305c7c65b891947a93272d9e6b8b9ad3d2d833ff9c"
   },
   {
    "file": "pdf/STAR-LEGAL-REQUESTS-IT.pdf",
@@ -1557,7 +1557,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "82a3ecaf14328487787590984a6b38a3e9f0e44002c5a100fb31785f799db9c1"
+   "sha256": "2b1c4b858bd952df758c937f4435e943b165a8c5e3b163c37e7b8460b7a6035c"
   },
   {
    "file": "pdf/STAR-LEGAL-BREACH-IT.pdf",
@@ -1571,7 +1571,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "b84b8d8e6e553e9c272bb864dde53873d04b3c92226b98783b7b027f2859b84e"
+   "sha256": "b7e7bdf1f6f0ea2490e0273e5d14597b8dbf4d24d4d763b152fd871f10b3c2ba"
   },
   {
    "file": "pdf/STAR-LEGAL-RECORD-IT.pdf",
@@ -1585,7 +1585,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "eb8c663ef8920fed4dfbc7690c30291db0b8622ef1d4833f1b2b296b1df5d145"
+   "sha256": "dca4b03a6bea036d8a580bbf5eceae996d5d811fa7d2f5a05bab4391ced00c62"
   },
   {
    "file": "pdf/STAR-LEGAL-LICENCES-IT.pdf",
@@ -1597,7 +1597,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 2,
-   "sha256": "ef4edd7c5ed158b92f323be4729bd09e189337282867ce4f22a2f7de0bcfb794"
+   "sha256": "6761a899152daae414e9e0de17e1cbe3fb2c971c0649f62b160481e0c664b835"
   },
   {
    "file": "pdf/STAR-LEGAL-PERMISSIONS-IT.pdf",
@@ -1609,7 +1609,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "8127419f6028fcf801383b3ef15ec2b2c934ffe3ba78d17db446054a9ef2cf43"
+   "sha256": "29a1def179ce4d22ca77c7a5ca0bbc9caf5c3512b647da4d789dac360cdfc2bb"
   },
   {
    "file": "pdf/STAR-LEGAL-HISTORY-IT.pdf",
@@ -1621,7 +1621,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 4,
-   "sha256": "2fcc737c86afecb923cd209334e934bc4e3a0b3f1197a945ff649a935d470672"
+   "sha256": "4fc9d485f30baad90cce7db04b8d5b460eb39dec7f17f0fe41147159b1216fe9"
   },
   {
    "file": "pdf/STAR-LEGAL-MATRIX-IT.pdf",
@@ -1633,7 +1633,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 8,
-   "sha256": "0b9ee08145f381499e456e5a5a9690087624ba0c7252be9c3a8dfc4048607a35"
+   "sha256": "cd34c7bd2955770d5a69d479ffa25328970ea28a1cf4c9c8f8ebac61cd4c54bf"
   },
   {
    "file": "pdf/STAR-LEGAL-FORMS-IT.pdf",
@@ -1645,7 +1645,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 10,
-   "sha256": "1acaa11aee0e899e783f0303ed4f9e8ff62b137cd99222c19d36079711a471b1"
+   "sha256": "cb7e686a11691aa43ed7e2d0ae717d141e89f28ba0e3a8ccb2aef08ac172f024"
   },
   {
    "file": "pdf/STAR-LEGAL-PACKAGES-IT.pdf",
@@ -1657,7 +1657,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "b06e5a3d7e62e14d92c33043aba160e28467c8aecc3d21e9d04821de879e948f"
+   "sha256": "5ddac1d7cb0b08065de6ec41859553ee3b81b5548325b06ed48f680ca658e311"
   },
   {
    "file": "pdf/packages/STAR-PKG-CONJUNCTION-SCREEN-SGP4-IT.pdf",
@@ -1669,7 +1669,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "173d7f45105cadfea2e29167bac710be390f897ef61fbcff625cd6b243721b0c"
+   "sha256": "894c43e05759ebbf43c8b3b621a6bcae0a2cee621e9d00eefb100fa6f6643c96"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ALBERS-IT.pdf",
@@ -1681,7 +1681,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "634d99401049a89b97e80c232fcf85839a4d7ef0f97e603fd3743f69ca644884"
+   "sha256": "b8de58c9627dd14304212bde8c18dd959eb25fbc46c86c456eb7137dc85854d9"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ANOMALY-IT.pdf",
@@ -1693,7 +1693,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6a2a1bb0db7c681e20b70daee6874b357310dbb2746d68942ecf70572764b822"
+   "sha256": "5479d4dbcecf4bbcb3471126d5196b9bc7adc213b8e75f711e5baec26bb3234a"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ATMOSPHERE-IT.pdf",
@@ -1705,7 +1705,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "31d2dfb78ae30382be357bb2965f32d5e82c5bdf20b1d69cf52a0cd224859f89"
+   "sha256": "d0c5b92184004f0447d588e787d7e3026a18e7d6038fb042aa3343c7acc2bfee"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-AUDIT-IT.pdf",
@@ -1717,7 +1717,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 5,
-   "sha256": "a1450f5d8ce9e5d9a50c06f2d2657a1dbaa0234e47964d51d0862b26ae384e77"
+   "sha256": "8dcc9ce781b14cb609fcb6b12486e536d5dacb5d7578c93724086a4daa7bfa9b"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CALENDAR-IT.pdf",
@@ -1729,7 +1729,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "fff11b9d33ee02405400e80e21921f7e5be05b043d0e27a64fb7ba6ef7ac0794"
+   "sha256": "41d8af0cbe6e4da2aa2d3c11a203a7583b5f6dff434a5f84880d8653dc26170d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CDM-IT.pdf",
@@ -1741,7 +1741,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4f6384ad197f3806189f21daface4ae803fb535bbcd428a45bf6a9ebd6c29384"
+   "sha256": "861eeb9f97338cf93a8df621f7d8573590ec1fd726fbc315d831c7cd8e223420"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CHEBYSHEV-IT.pdf",
@@ -1753,7 +1753,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "11a1379393626f3525e9d587d8778e92d16473688bb315a1a265ee1b65ee5b79"
+   "sha256": "72c342b79b685ae41de986b1961e25eb367e23519f1187a0b84fb2732ce9ff52"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-COORDS-IT.pdf",
@@ -1765,7 +1765,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "67def2662b94c0bc969a8fe1ca9a79b83f46e8a158ca9118cd2eaf98051e6476"
+   "sha256": "2e1912b58b7c19efaaf152ca06e62c37fa06a1ede8c11e74e9f1db7e09be655d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-COVERAGE-IT.pdf",
@@ -1777,7 +1777,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4d67e353999bea6330dd17fb6f35a4356c0767a42932fc26144d66ec08104cd3"
+   "sha256": "cb1104206d1871b0a9938b9e3ad3921c4a25db65da1817d07cc9660e7f4c37b6"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CRC-IT.pdf",
@@ -1789,7 +1789,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1f9b762942b3c2c54390ec0fe780034409545f224740b7b425903c98d388d011"
+   "sha256": "dc271f08227ad9463d5bd848d56417029484bf5de8c85c8d1331313d72d16d54"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CROSSCHECK-IT.pdf",
@@ -1801,7 +1801,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1e616c119f8820bb295e9dbea0c50c5dcfd902d3861505731a22f632980bf151"
+   "sha256": "bb6cf8fb45843b07137bd7d7103ee725061d1ecdb1932d24e47597f9a298a520"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-CW-IT.pdf",
@@ -1813,7 +1813,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "f3414151817255d48df246c5e28c0e1daa30876a43c6fe8565d869b562db7527"
+   "sha256": "1029cfa26e3377def1694c0b1f4c2536d10490a230f1f749332c17c68f456531"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-DOPPLER-IT.pdf",
@@ -1825,7 +1825,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6e96d9474f9d0e544bc9f17cdbac1a4396b9258125d114e244e83e5839a48f87"
+   "sha256": "1aa05182fb8c71a06e6d4e6b17cfd85f762f523cd95ce7546a6efe3da8af7ce1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ECLIPTIC-IT.pdf",
@@ -1837,7 +1837,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "89d71c5baa445af45654648318786ea87e02ece6054c4c2b11a1078334f457e1"
+   "sha256": "dd43dd9561898f967d6742422ecf35b355d9003ef3c37b8b4462a57855dbb007"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ELEMENTS-IT.pdf",
@@ -1849,7 +1849,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "68ce8486bab48baa3c78562da1de65a0527ca0331cfed981edb29362f86e8daf"
+   "sha256": "fec7854ab4756b1432a6343f04b42781392b2d0fbd9bbcd1edb6f5b814b98051"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ELLIPSOID-IT.pdf",
@@ -1861,7 +1861,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "9c3d76faf5e6c020d8c4e0caaf5c18c62c916772ebe012c1c6284b0234cb7666"
+   "sha256": "8be836f0dec3b77a682390868627e7d3228d0caa550306989649c9ed94a2f322"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-EPOCH-IT.pdf",
@@ -1873,7 +1873,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4e07010fe33976961788914e2215f5ee2b4a9db5dfa7d80ae1bf824e7a29b4ef"
+   "sha256": "f60fc40943cf6405573fb144d9ce6905f462345e4c435dcdb0957bb49b403aee"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ERA-IT.pdf",
@@ -1885,7 +1885,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8985badb8de53a1ad100612363d4a9bf2611b1ea403d70200ccba1110d6f901f"
+   "sha256": "98c8a2d8dfdf1e0ef4be1be46d9b0f336de2de7dc2d9761a757301bc5263334c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-EULER-IT.pdf",
@@ -1897,7 +1897,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "47108059ae554947d75c058473829422ad278d994b85ea5374dc70f15703f2fe"
+   "sha256": "8579854609f59c408ef3d6fe9b631cb4e3736fa0bde5f237ad34dad895c0bfca"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GALACTIC-IT.pdf",
@@ -1909,7 +1909,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "dc0f0f1a53234f51667e17f553937561c1bdaa1eb1290263d37b121ad44c4a53"
+   "sha256": "3ceb886012cfb2c9ba42f690247867dc3371a4f4ee9fe3ac15f5a3f17c608154"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GASDYNAMICS-IT.pdf",
@@ -1921,7 +1921,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "acb611bf89c8f8365b2f9d62f9e60f4fd6f10743736da53a2c3c9810ceee8236"
+   "sha256": "ef6a42771b7307f66e39f578dbac2cbf07e5acb3ba62b1464cb6603aba1b35b5"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GEODESIC-IT.pdf",
@@ -1933,7 +1933,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "2a0c05a48da5db998a1cd7003b9e5ccd1c362b5f1b7891009e0b7139eeaf3495"
+   "sha256": "76f0624b7cc2c5f0685e7a3dadb47216666209d5645ed5688c46faeb787caf67"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-GEODESY-IT.pdf",
@@ -1945,7 +1945,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "d5fe1d33a546a4d6138725f90e9293b59278043f2e3f4c5fd7dd43fc45b56884"
+   "sha256": "ad9dcf47624da54f733932c7b3c4992d227309820ff01a9b76c6b3672c1585b4"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-HORIZON-IT.pdf",
@@ -1957,7 +1957,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "a1c74030ff5e66918f31a084d7f241c451ac93a9096ea3d046a93d8209671ad4"
+   "sha256": "7b4fa2619ffc82a882799bfa2923fdd7e1bdee1abed92bc2e27386e85f9bbbc3"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-INTERP-IT.pdf",
@@ -1969,7 +1969,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "35e02d6a1c247cd5c4af7a14d6bffd35c2f9d7c075e8a62101e1b7aab1998590"
+   "sha256": "acf2d8946ba5d81a9e95e7adfed9785edabb1fdec2999578d0f4e6308cc4c707"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-IOD-IT.pdf",
@@ -1981,7 +1981,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "8289962bd407a22c35f6d6397123e8481f4c661d8d219cb87f27ff53286a0f0d"
+   "sha256": "4c3a0b5c7a81b473154f95253d3cfd98b624ce1186500402d63ac1f6e44cd1e1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-J2-IT.pdf",
@@ -1993,7 +1993,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "46dd1a5c950a40f0a08ec32b9061da1698655e5dd67664af81fd993aeb78a390"
+   "sha256": "c69adc58bf7d8e974ff3a27ffd48ad685ee10784bb89870d91cddb424d0e8af2"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-KEPLER-IT.pdf",
@@ -2005,7 +2005,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "16e97c0fe1dfd80cfcc6c6b62174e1b5ca348a368bb054b9d55908fab9b738bc"
+   "sha256": "efc2f1a55336b3a999ed902453f705eeecb2af0abb9c349602369703159ee239"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LAMBERT-IT.pdf",
@@ -2017,7 +2017,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "3ba3da6f4d2953bb52fbde23a178c2848398f1e93cf8c158dd8cda9eb4ebabb7"
+   "sha256": "3468f2b862a28dcc29180ab85b8b9f9a338833d7c36132bf65fe928b76e2f596"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LCC-IT.pdf",
@@ -2029,7 +2029,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "59082842f256486c76033234a7db2bfcff7b1bd55a812d998904b8ee284a2977"
+   "sha256": "2362f699f7c8bb786442bc6e7c2905880986c716cc816a2f696ca1742d067598"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LINEFIT-IT.pdf",
@@ -2041,7 +2041,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "bc73aec9b1b35a042a350a51bb1578ae9e420d73b34bda96896dec11ef66946e"
+   "sha256": "c2e531d47e07dfaccd0990cee7feacfe2546a1fd6562f2155b1562f74538089c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-LINSOLVE-IT.pdf",
@@ -2053,7 +2053,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4b1728c3eea357e3ae2528245938ac79d2065ec3b6db54e53ab70de2b8c6399a"
+   "sha256": "b9c787fc31c0cde7574a71d11d818f9f8f22edc6d1c1fa989adacf48a042c393"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MANEUVER-IT.pdf",
@@ -2065,7 +2065,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "68381fe59c7965e7b4121eb98df309359c1af01cdf7a6b0f5c21057fda17055a"
+   "sha256": "b3f1dd31075c2a25aeed742618dbe31b4ee3b1ba06a2a0cd8d535ad864fa2762"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MAT3-IT.pdf",
@@ -2077,7 +2077,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "fa913564d9c1669470c19cf2422a7310bc4ff864a43b45263e2fcec96fc97ddb"
+   "sha256": "23ad808bd41c5930e181570d883af5ea26f8d86e8a6e60965965f36db1446afb"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MERCATOR-IT.pdf",
@@ -2089,7 +2089,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "674a294512f81e04aafff36ac01b447eb24c5f477b5e49be4a866fafe0bee28c"
+   "sha256": "c826736446b1f054cb78681ff13aef1c3c6e919f20273a09aad9a82573d23bf8"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MOON-IT.pdf",
@@ -2101,7 +2101,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "293bb8946633c04d008f5d44aa38797ee0e5994542726473d769654df9923fc1"
+   "sha256": "deb8d7072ed8d107269467166fc87b73df2bdf2ac1f28196cd41556fe91c07ca"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-MRP-IT.pdf",
@@ -2113,7 +2113,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1ad842b75a9e551de76b8af936a7f5046755ea2c54c5c5786cef5e155c38fa6f"
+   "sha256": "e977fe710d56b293354bdb36b356a73e8e28909190ecef92e287da5a9555d7fd"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ORBIT-IT.pdf",
@@ -2125,7 +2125,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "806f38f890332964604735fda0f4e555bc81913803e2803d5fd0f64586734aa7"
+   "sha256": "3961cc7ea3dd0c958cc08f56e2396350fd3ed56c8338f0767a2bea861a3e17b8"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-POLAR-IT.pdf",
@@ -2137,7 +2137,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "412dd58e2d90efe5934e0ba838cc07b8bff377d47912895100ff2ba1111b827d"
+   "sha256": "45d8d9f7e1afce093b38eb715f7b80ee772cc3885df76f83f02c066f1bd99bb0"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-POLY-IT.pdf",
@@ -2149,7 +2149,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4d2d72192870d13e60904454a3cdc1018165683d04c81664b6bb1838f3cea1bd"
+   "sha256": "695f34d7ca4cdd1f00bf8c3b28b5305149ca9ddeca61b416b61f902df84dfc70"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-POLYFIT-IT.pdf",
@@ -2161,7 +2161,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "aaf8c0a3b6fbdc324297818db0cdd57a19035233aa40f8a071a3e5faf4d5457f"
+   "sha256": "b8cbf479dc31158fba8a7ca22f499f00f06fb0c60ceb7cf48db95f47f08e7bd1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-PRECESSION-IT.pdf",
@@ -2173,7 +2173,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "329cb8412216eac1452048982b72bb784caa787cbe395993a070d3deb826e089"
+   "sha256": "41b7437ed644189779790bacedec3759c8fb3014005c80de058c7e043dff1b80"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-QUADRATURE-IT.pdf",
@@ -2185,7 +2185,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "ce1e1dd5002ffa0d8353efe0d200bc4f87d13bf2070e8568694b423d24e0574d"
+   "sha256": "5feb1ecd1f7e7c0019e35db3fb3956926731cc50afa6832ed283f19995130ca5"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-QUANTILE-IT.pdf",
@@ -2197,7 +2197,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "001f53b01ad6165f971c4b6f3799215cbb142de1336ac47ebd2eca947131a8f4"
+   "sha256": "d02a11e09bd9e0c688baa58552ca23854f73c93f01a3cc13995fa6ebe155f86a"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-QUATERNION-IT.pdf",
@@ -2209,7 +2209,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "76e22eb4da0c532eed64b1da10de6b20bfdb3e463bfc2561770450e7fdb9d2f6"
+   "sha256": "4d889f83b09b6feb7e594bd4166b435814cae03700fa98162ac54362df3c61d2"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ROOTFIND-IT.pdf",
@@ -2221,7 +2221,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "306dc6d80733adfeb011d9523f8a823ed126039b24a5c433d454b41e951055d9"
+   "sha256": "ccb760c5525496cc9f70d509c7dda530b83ab28097164ef8a9e60d05994aec8d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-ROTFRAME-IT.pdf",
@@ -2233,7 +2233,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "72968cf11df55a1aee382ecd8171bdef92b6ad550206d86dd84282942f4568a0"
+   "sha256": "48516c7a0526f7dc88a0dd889ccea65e5cffabd09dce07c5ebc3de37adc447f2"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SEXAGESIMAL-IT.pdf",
@@ -2245,7 +2245,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "0dbcba8e867802d0107cfa23f27a9ee4a354bfd0a16225f38cb67012d6c77621"
+   "sha256": "fa8f998db536df34a658a722d2f4fbdc4a1e662b35a26bd079ae03c270d8b8a3"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SIDEREAL-IT.pdf",
@@ -2257,7 +2257,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "61be39a99b5530db3ece3aa105f198844517b5d84ae8861dff8b0c82749380ae"
+   "sha256": "4393898d37d85b6d118bd402ad55f3e4896931aa9da3003a1f7496cb57f85d92"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SIGMA-IT.pdf",
@@ -2269,7 +2269,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "45d00fd539a9bddf52295589a637df590df9383fdd29b82cd656498a5a7f40d1"
+   "sha256": "fff648dd3502d70fa16f032d57c06d3918ce38921d5754362610567f70c183a8"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SLERP-IT.pdf",
@@ -2281,7 +2281,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "33daafc45aab317eb58a69f95170fbd6ea7f3a1583b54f658a6fc1f377b0dd40"
+   "sha256": "88aa194950b58f5018ff917aec135062bc285d04cc07d5e730d5b7c91679bab3"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SPACEPACKET-IT.pdf",
@@ -2293,7 +2293,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "796040d1ae9208f2b8195815eee6529cab15e66aa8ab409abe994c908d83238b"
+   "sha256": "87f048307f6a6a376f375121f6c68ef61e9fa86872d9ed42f9ed2c3296d5450d"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SPHERE-IT.pdf",
@@ -2305,7 +2305,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "3e9e95a65f8fee056cf4387dbc8d2e2fb38e9287a37493e83e30d1cce3cfdd9b"
+   "sha256": "ec7bd0c032280e6885ddb75c8546e0beede9e086ccb512d773bf55e937cae884"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SPLINE-IT.pdf",
@@ -2317,7 +2317,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6eb4482f81f5dd4df4462895478c6f89051cb8e1216075852a12bb796dbb6ffe"
+   "sha256": "d720e07efa59a84085cc1e6c2b948ed3b7e2dad75bd9eb9ed1f941c794127cfd"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-STATS-IT.pdf",
@@ -2329,7 +2329,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "b2cbfd952dd7b44a13f6aa5cbb417bbe938e60b6b231adf867aaa7aec7da1f8b"
+   "sha256": "8eb169b112b3c2935757ef909b80b4a17f87f7968747847a0d7de041444ccfb1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-SUN-IT.pdf",
@@ -2341,7 +2341,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "ca5e3a1aa598e2675657f46d0bb4492241e0f6fc728fb577bb823772dda84768"
+   "sha256": "fbd8689faf8c373d3fb542f4998913c416b08a9fa03c23f3ea3fdda53772c124"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TABINT-IT.pdf",
@@ -2353,7 +2353,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "6d5c31a55241ed44c43ce8d74782457384d131bbaff7a878b5a990b11b36a52f"
+   "sha256": "b6b522d376aa0184dcbf67db07afa0f7aaa521514f4e350c5bb26abbda766af8"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TDB-IT.pdf",
@@ -2365,7 +2365,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "bbd13a67dd483c3cee65210b3ad121b1b064c3ab35371e9d36ccf3765b582779"
+   "sha256": "42cabd8f16379bb0473b6446510bc01b19b651e3a798501655433712699aeaef"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TELEMETRY-IT.pdf",
@@ -2377,7 +2377,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "86db068b433029d0d722535c6c98b7f50cd9248c262f64a9529e01b4d570df53"
+   "sha256": "4840c8e694d3d0c4f672ac9683629a1b49b6710a41daa01d98281ac1e2dc21d6"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TELEMETRY-C-IT.pdf",
@@ -2389,7 +2389,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "dd8a2aebc05b8208c87364b71bcc66a516e04e11b4c8d44211d1bfc05ae8fac0"
+   "sha256": "6458f6ae28913a4d2e53d6c6837f733d6fa59caa34dd234d8c7cb306c8595cc1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TIMECODE-IT.pdf",
@@ -2401,7 +2401,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "aecb523272df01744f0f71dfe109012f7dcdc7c968a6867fda4bff87209a6f75"
+   "sha256": "2b128a8dd3424759159ed796ca0fcaf55bc887e946190eb7f9275ae8bd0047a4"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TLE-IT.pdf",
@@ -2413,7 +2413,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "4da843d44f58f1c468d18ec310f59e4e03973cdb8c6715ac8d77bbf1766616c3"
+   "sha256": "815f65d89ddf672949d3ee1e9ce60c34e4a93c803860f9c1e9020a221ebf30c7"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TOPO-IT.pdf",
@@ -2425,7 +2425,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "99d8dcdc6cf82510a50fcd51dd5c406a4f4012a5c8ae6a9de854c1e486f1e762"
+   "sha256": "e60c91e0d04f7d404f958d667f55bde91a53bbd5d741918cfb87bc7b145e29e4"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-TWOBODY-IT.pdf",
@@ -2437,7 +2437,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1d2f61de77df1e148632f001ad0f8456eaec532f18671bb0532207f8c3adff1d"
+   "sha256": "0b4efb210d7418aa8909a582691cf1c870626d5a2d4dc96d3b7457bbf0a22f6c"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-UNITS-IT.pdf",
@@ -2449,7 +2449,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "1c7474c46a41ae9c4269f37375b123fb2fe5f4466cbed9ab8f18844cc9127e80"
+   "sha256": "2b6742df4004ae1f9bc4b93acd8a335545d3239621c088b9aa4b792e61ef4bb1"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-UTM-IT.pdf",
@@ -2461,7 +2461,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "198507ed9326f1f8cba4fca38672083f39c68d5f953881e6da2c45fc96bb1572"
+   "sha256": "4414473f6500e39738577f18a474742f4852b32e3247ee85484f525b438237eb"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-VEC3-IT.pdf",
@@ -2473,7 +2473,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "f4525325de5e0793abaa394bb6066e3df78f01b312b8dda10ddfc3e16987193f"
+   "sha256": "76fb8fdc3dea2e0d05a97bb6964d1426cc9c952420bfaf458791eedb60132c1b"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-WAHBA-IT.pdf",
@@ -2485,7 +2485,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "9e9d7b1c5af51b2c05668ffa8ded748dad4c12c2bcecb23ef5f04bef0c8a4d8d"
+   "sha256": "4119dd5ea2184e0a074f6ca44968ae817c006eca71bb1c316f9c07de09dc2366"
   },
   {
    "file": "pdf/packages/STAR-PKG-STAR-WRAP-IT.pdf",
@@ -2497,7 +2497,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 3,
-   "sha256": "ae16ce641dc880110bf983eba359c2f1a2c41002f280af1d8260f055d46d101f"
+   "sha256": "83ab24ff0d6556c95a0ee51deb98a21dd12d7d60f57b0266a22b18ad448b7aa7"
   },
   {
    "file": "pdf/forms/STAR-FORM-GDPR-IT.pdf",
@@ -2509,7 +2509,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "c22ca95d7703b9cdac08a32e8690fe2cf3a7d3272ee8f784e1af2795cf4777bd"
+   "sha256": "77defdcc7d1ee4631236916e05f75b1a009c9f2ba8553a928e6168e5589451a1"
   },
   {
    "file": "pdf/forms/STAR-FORM-VULNERABILITY-IT.pdf",
@@ -2521,7 +2521,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "75346f358f8f7459e2b5d3b3f7dd8f635dbf963c7ac36a2c0bc1fa220d5111dd"
+   "sha256": "ea5765cb27366a56db93801a6b3f9f2fb22091c0f832fc0f49f4303c67767035"
   },
   {
    "file": "pdf/forms/STAR-FORM-ASSESSMENT-IT.pdf",
@@ -2533,7 +2533,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "671a2f003a24c3eadd88e636e23cf2a09dbbf395cbe818bfbb43ddffcd1ceba9"
+   "sha256": "b9c6c3486d4bc0d59a5061813fe4335d6f7ff08570162dd08a2d683561068d08"
   },
   {
    "file": "pdf/forms/STAR-FORM-NDA-IT.pdf",
@@ -2545,7 +2545,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "86501584e0a0a60f3ae726fc47e09debbf67633b10130c0e4539594d8d8a5560"
+   "sha256": "7b07d45c61f798ac7fe362366efe7705d4d1a180f33acd2a22c5b965fec60e1f"
   },
   {
    "file": "pdf/forms/STAR-FORM-END-USE-IT.pdf",
@@ -2557,7 +2557,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "adfafe954d6cdffa96c878551e885e5221dbf2f9b67bd62ddd22193964ea1bdd"
+   "sha256": "6e2014d567f6276e13c800faf4532e6ed125f658eaba63dea7f94724d35bfb0e"
   },
   {
    "file": "pdf/forms/STAR-FORM-BILLING-DETAILS-IT.pdf",
@@ -2569,7 +2569,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "41c4f951b99de0f4ddffffaaba8c95526cdf9cfdf9dcd95a1e33f55a1ebeff61"
+   "sha256": "53fbcca24954cd904ec1f7a93856bf9e58d7e44d184e2b993c3b18383835f7f2"
   },
   {
    "file": "pdf/forms/STAR-FORM-ORDER-IT.pdf",
@@ -2581,7 +2581,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "cc85a7bf0c737db8072a46aca15e416088c9532d81293eea7c2064c6ba2fad93"
+   "sha256": "0488520ef5679e9b901c40d8f0791db81c497c78e743ca15edc38b4110f3ba1c"
   },
   {
    "file": "pdf/forms/STAR-FORM-CLA-INDIVIDUAL-IT.pdf",
@@ -2593,7 +2593,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "0f6e237de62e6ced138b13f1795eeafb303742a27b7e1b2b3b2c8d59dc0ebee5"
+   "sha256": "5cef792f8351113ab82a4ed5cff5c708fb34965a5be506c34b8dd0134ecefc9b"
   },
   {
    "file": "pdf/forms/STAR-FORM-CLA-CORPORATE-IT.pdf",
@@ -2605,7 +2605,7 @@
    "version": "2.3",
    "date": "2026-11-14",
    "pages": 1,
-   "sha256": "ee425af8aa3de9887220bc0063da9e2b98060a36f24840a9bb24167739b55241"
+   "sha256": "f5f6eb82a69cc94bf2f2f148f30db4dbdc4ac24ad689ac0ba6dfa0ceef17d90e"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-2_penalty-n-EN.pdf",
@@ -2617,7 +2617,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "94a11e96dd27eb92631e4b3cc166998c150fd0068a4394e10050d4a3c9869265"
+   "sha256": "544b94d347a8b039d9e962174efa94cd232bcc705dc59dc993e76577cd7484e5"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-2_penalty-n-IT.pdf",
@@ -2629,7 +2629,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "a4df6f1936a204aca6c5c3e966ba369a84ab05466142ff9800e9aa72d0a06d5d"
+   "sha256": "e93f207e2e684f171c2d25c66cff8d3cace3a0caea326f95a422f07581680405"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-2_penalty-y-EN.pdf",
@@ -2641,7 +2641,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "170f83b1a8d7e3432f2459ffc8f0ec68f4dc4e88b29eade0de57abb9edafeb3e"
+   "sha256": "80a84b6e00091dc940a6c0d841164e7acb4fd0c92565e5e5c8d98568a5c464be"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-2_penalty-y-IT.pdf",
@@ -2653,7 +2653,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "55d309e15c78213de417c0d973afdf29e826af91cfe5a8037057d1164c616a91"
+   "sha256": "16ab7111ede5c89933802ef33dab24ef33c158f1c6af4998c34c733851a78d0a"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-5_penalty-n-EN.pdf",
@@ -2665,7 +2665,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "d4c9558a23eebe84d882765334675c6bd47d027aec96207bc7326838b5ed7a91"
+   "sha256": "66dc4e72d230e4a230b6f17fa5a5adaa658a44de69b78f9f24821555a0451ffb"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-5_penalty-n-IT.pdf",
@@ -2677,7 +2677,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "ab2b6d89ce5d9d42bc6520bc81cbc0b44fb3616d39dd6a09bbb568c4ad222910"
+   "sha256": "6ea8c3024e3196bd6cb867ffcacdb1e244370bf947892bc544a3382b03633947"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-5_penalty-y-EN.pdf",
@@ -2689,7 +2689,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "991a78856e619fce5a57342ea2a3312d9832d56bfe1b387567c683df7836eef4"
+   "sha256": "7a1365f1362e86aed3bcfa13aeb28c99ac9ef1654e9e2bcda071c876baac4cc1"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-y_term_years-5_penalty-y-IT.pdf",
@@ -2701,7 +2701,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "b98568bc8d696b172f6e2a9570291a24e981754daaf16aa76b29dfe2b201ff17"
+   "sha256": "27716bcbb9644881b01bbb4cb1de3d5f7ecc0c504be3c12a151002eb496be66a"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-2_penalty-n-EN.pdf",
@@ -2713,7 +2713,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "eb78b4fc43c24522a2eb31bf830551c87685d532ff68ca873cd1079c5c514d41"
+   "sha256": "d67f87d6c40a369fcaa02083bc203eed40c4a2457a86fb026c5f13f62ff51b79"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-2_penalty-n-IT.pdf",
@@ -2725,7 +2725,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "410227cdf736c5c6f31a025304467c1706d24c588010b09015d10c3e49ba5c57"
+   "sha256": "f1b76ab813f47eba4cce69bc7b1f3cac24ca02712a60082e5ef6ac44a8ab289d"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-2_penalty-y-EN.pdf",
@@ -2737,7 +2737,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "6a729c2acb27ed04a129c0c529b75a7c3a51a1fabd4f341d92c6cca34e76fe15"
+   "sha256": "5aac6eaef9aa44f5fb3bd83276a246d894e6de29360ab7386c3bc28a80191f3f"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-2_penalty-y-IT.pdf",
@@ -2749,7 +2749,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "6308f5b7bf39132402763eb311ce44a0fcc4d40f032ea66902de8237ada97281"
+   "sha256": "d2a20550f8f3780b651eae42960f70d4b2dcf634685200e10fe6d4c02084c0dd"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-5_penalty-n-EN.pdf",
@@ -2761,7 +2761,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "3423eb9e45dc161bac5b536873a93bd88aeca52098106bea6a3acf4cace6b5af"
+   "sha256": "30e960e3371d270d151afb0b8389437a716add997017eb7171d3434bb5a30324"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-5_penalty-n-IT.pdf",
@@ -2773,7 +2773,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "581da2ceb0f70446eeef15d443d288c2c6e5adc2ad1ce1434088b3ec431c4143"
+   "sha256": "7255234c202c86afe0d5efef932b5548e171c4146ed55a6cc9646356d76fc476"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-5_penalty-y-EN.pdf",
@@ -2785,7 +2785,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "8a229cfeb89e0bbe9a5a55592863c188152b6aaf3d108b3980b65db7bb873276"
+   "sha256": "7c1b24788e2eab827e93a1b92ce7c05bc74989d10f38c1994b119e87d5d09380"
   },
   {
    "file": "pdf/templates/STAR-TPL-NDA--mutual-n_term_years-5_penalty-y-IT.pdf",
@@ -2797,7 +2797,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "576547614010818ee423443760872397cad8beeb83d01fd41c8d8109880420ec"
+   "sha256": "7039a85e9a7071e7166f88eeb048e59d85f2945d2b8484af9554b549a985a76a"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-n_ip_to_client-y-EN.pdf",
@@ -2809,7 +2809,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "67fb996714f2bff7f6b639a8ba3ab2d5bfa54de68636c9145ead7e1b74de6c74"
+   "sha256": "3c88f0a435c9fda03a63a456669e4c9dfe751145c9bc2d90cf465791ca803888"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-n_ip_to_client-y-IT.pdf",
@@ -2821,7 +2821,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "a1af4cd76bbddf8e54e37dcb22f278f390472fdbe2c64c517bbb04f6672bb1d8"
+   "sha256": "25e6d7af31c21d8449b9821045dc6c0b6953fa9178e35b1f6026bf9737ecfd28"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-n_ip_to_client-n-EN.pdf",
@@ -2833,7 +2833,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "fe22e82ed2699fa7fbba41c8b60192fc12be13ec020261db72f819da3acf0efe"
+   "sha256": "0d848f8fb8603a4e4ab5444ee1269cf494781abf0f73701792c87ce54359d825"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-n_ip_to_client-n-IT.pdf",
@@ -2845,7 +2845,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "60727a1c76e15784f016bbac567cf6c1c852ef7253a941a8de7c60a21536720f"
+   "sha256": "698a7c339fb9a9953b883e0a0bdd5dbd10afd5bf68103cee8eea3f16ba386a57"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-y_ip_to_client-y-EN.pdf",
@@ -2857,7 +2857,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "25ae38f1912a1801b95301941a85bc3d5240c4bb26562e9e4c08c9f7468c0612"
+   "sha256": "ba3b3feb9581c000a197771c006a090abb6c7310556790198569b501f1b900c6"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-y_ip_to_client-y-IT.pdf",
@@ -2869,7 +2869,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "7a1282a70e438f110c751ee4cdfc6764336380e8c434dbaa43903515be0fcf9c"
+   "sha256": "a143e1607a7298db5fae109eb45b45ea0f10c32c1fd5cdcc7ddc8b8682c79104"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-y_ip_to_client-n-EN.pdf",
@@ -2881,7 +2881,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "80171f4dc011429054f666e38f716385a6ad46564821eeb65b9a8690a1ea6ce7"
+   "sha256": "85a90297a4b0bd7694987ddc0d7916fb8fe609be174c947a31125fc5c0c5e39a"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-fixed_advance-y_ip_to_client-n-IT.pdf",
@@ -2893,7 +2893,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "93c92b6dbcaab2f6f932506e2dce84ae30b9c2fc1a751adb9f09e4759db2f19a"
+   "sha256": "bba9fb9451c11b0f8bc0a8b010d8fd00fa37b2cbed3e9528412680013fbc33cb"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-n_ip_to_client-y-EN.pdf",
@@ -2905,7 +2905,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "d43084505b404bbb34231c829e2bd574cca9037491a6f31abeea0a93ff4c500b"
+   "sha256": "278345415cb9f894394f3e4199bd027f2ff5cf9f0a46b71c315b8dde439d7c99"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-n_ip_to_client-y-IT.pdf",
@@ -2917,7 +2917,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "f6e2e6b02e89b745bedf19f9d8fcda8f9592fcf8d8f499d305d0fa671efba13a"
+   "sha256": "639a218f4f52b36faa82a585f92f3afb4b7bc6a0df42c1a6d01bc0b89e32335b"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-n_ip_to_client-n-EN.pdf",
@@ -2929,7 +2929,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "589570df1bcba3581c0a25d3e81babb9528598fb1e851ab1f1fd65b1f898f87c"
+   "sha256": "ef20bbb1c05d90b5aee2585498c174134a47fa8e22a93569133b3626f3e5fe6e"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-n_ip_to_client-n-IT.pdf",
@@ -2941,7 +2941,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "e49eb6e5a5573ffd499f2369a27794e21df9098e11e8a9d593df2e2194bcc348"
+   "sha256": "3cfa57bfb35a10b63e87b9759efa313775a13dfaa941361efa08fcd3006a4d13"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-y_ip_to_client-y-EN.pdf",
@@ -2953,7 +2953,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "7e02d4017a2c2bd9ef3092a72164d7d9919225ab1a640db0950a51d8c4a93412"
+   "sha256": "6f2fcebc59980c654d2e0d8fa63565357da97247d2ba349aab099a8d48d7d8e2"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-y_ip_to_client-y-IT.pdf",
@@ -2965,7 +2965,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "d59ecd046bcd435262d0ff62685c921a012bbb02c1d06cac75a24d9bfe7e4e29"
+   "sha256": "042ea777e42d36b5f73bdfd8e84a96b34cc4102046649c8c95e2e9224138d773"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-y_ip_to_client-n-EN.pdf",
@@ -2977,7 +2977,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "fc354aac1907e6d9b828db3d9e2f005495a0a388cc7612ca28b558702b5c0355"
+   "sha256": "db4254395a52d117f0a99d743e0b480ac107a6baa7ab90ae439b7ac465b148ac"
   },
   {
    "file": "pdf/templates/STAR-TPL-ENG--fee-hourly_advance-y_ip_to_client-n-IT.pdf",
@@ -2989,7 +2989,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "82ff636d093683f243f3aac59f5123496e09432c1d50be63ee147ab69251800e"
+   "sha256": "bbb08967754e1dd4baf2da577512a3dd344a8dcc720378067a4e543c656a0b29"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-y_warranty_months-6-EN.pdf",
@@ -3001,7 +3001,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "c0e57e6e1c42e3281914bf3cb0c5e8bcf30d34b55f7bfaa0e91f2060d9c90459"
+   "sha256": "7fb5ec4af23832e160375140f32c63fb55f40608f1928f5c52dc63daff0c4a0e"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-y_warranty_months-6-IT.pdf",
@@ -3013,7 +3013,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "498cfa3cfd02514425ed9b9d9566040fae646f786590cc4e1951b618353c020c"
+   "sha256": "abb921510de60c0cc03bf0c1bc359e4ea962dfc0814a0cc85a8c7e3b66748ba7"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-y_warranty_months-12-EN.pdf",
@@ -3025,7 +3025,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "435382030242c64f3bb7330b4689dee841a427485acf2fa575804e5a88d35955"
+   "sha256": "36baeb18de95ddfff31313c3516f6c916e26b7a3011051781cbf05ed980f8477"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-y_warranty_months-12-IT.pdf",
@@ -3037,7 +3037,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "d164331740134f2262e9e1816d7591521baa07debe8b1ef048685cdd13dc6ebe"
+   "sha256": "0c1f13e914471df3540baa112bb419185a1461599f870c42fb98821ac3e3314c"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-n_warranty_months-6-EN.pdf",
@@ -3049,7 +3049,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "c41f5b38650282bf96b330866f68e43336ec590eff16db7abe820dd3eb423df9"
+   "sha256": "773f9023b41dca422500f7e5846d7843c2c06eb9636b39e6c4530311b60fff35"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-n_warranty_months-6-IT.pdf",
@@ -3061,7 +3061,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "df2dc0a70a05bf6cf807a3eb1eafdb0477901b46c08557b6826bf94d60842264"
+   "sha256": "6bbd86ebd68985287e08834b6bc5cfb6f6f17217ac2a5e492b94f0ebac93ed88"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-n_warranty_months-12-EN.pdf",
@@ -3073,7 +3073,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "cc7e5cc8e66bedaf9bd7dafbe8150373d5b8f5f03f4c5b1db621b4c11ced0188"
+   "sha256": "5c4145b64a9a34d8c61d80884b8b904ac94120d413a948d179bd2b3ff28853b3"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-client_acceptance-n_warranty_months-12-IT.pdf",
@@ -3085,7 +3085,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "1dcf7c0edb56fc0bbc0138d2c8ae47c56037251e376fa489145df50b094122e8"
+   "sha256": "ed7d8fbe624d57a4fe5571c6999a5b86f337bddf903525d4c6ff2e9be55aafdd"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-y_warranty_months-6-EN.pdf",
@@ -3097,7 +3097,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "90b08fdc7748aad0b0c62f0187039056a4e52411cb0347b6a1943e881678f6dd"
+   "sha256": "2744f2ed529fe2efe0e5c6603cd585a7e2fc16c4d3467eea4a8314f29ce1b3fe"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-y_warranty_months-6-IT.pdf",
@@ -3109,7 +3109,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "25002401e5735f6d171242c02a4080b51c0bfa6d250df9b2f4baa37cb4eda6eb"
+   "sha256": "54baa827e8a54c4299479bc2905bcab5e975d915fc8088396b0ab70aa2c4b65a"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-y_warranty_months-12-EN.pdf",
@@ -3121,7 +3121,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "d96146de84106dbc804a6de00a2232abcf4fdffb24864bb8ccb4af64dc65a38e"
+   "sha256": "05273e960938b3162d11703fdf4a91408b6ffadb07f9760c8e285d3b64320a32"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-y_warranty_months-12-IT.pdf",
@@ -3133,7 +3133,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "fe10a07c6aa0991b98986eebee9c9e03edfb4b8ba25f37d1ffe0738302493a10"
+   "sha256": "9813a779264f09065dc51af17dcb95cde9e19fe40dc7f35eb6deb1597cde8406"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-n_warranty_months-6-EN.pdf",
@@ -3145,7 +3145,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "e0cad8ae2c9332c02cfab9ea6c74c200cf74032a1ed9d74fff21aa83ce85af6c"
+   "sha256": "5094b006baea0a07485fea0bcdf6baf6de3726a69c761520eb23e946a2fec443"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-n_warranty_months-6-IT.pdf",
@@ -3157,7 +3157,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "0424d0a61bb676954e9114d839913ffdcbe2176c7623196f0da52e619de0222c"
+   "sha256": "dde057b4207f5d9d0b87278c2eb1929839e497e9c1858ec0b782a57c1a265a4b"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-n_warranty_months-12-EN.pdf",
@@ -3169,7 +3169,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "ad36655e58031f65b90df24a0b1dd5ac95f7155c0513028de64568203709dbbb"
+   "sha256": "11abd9e7c286ee9ced132a406475e69b184f8805eee664636fa2f12ada006008"
   },
   {
    "file": "pdf/templates/STAR-TPL-SWD--ip-licence_acceptance-n_warranty_months-12-IT.pdf",
@@ -3181,7 +3181,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "a51cd9b3f694eab840ea930836faed03e91f4305338bc2592efcffae37a7c1de"
+   "sha256": "e33b6bf83c9e89ac22ac743bb20f6aa7050137f3e43cc2b9e9644292546d500a"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-y_auto_renew-y-EN.pdf",
@@ -3193,7 +3193,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "2199a05b8c270a4e0b0f75005569eca92c14ead237bbd4b4de7f499fc4fd4c46"
+   "sha256": "caaf93e14b0d1659ac50c02cdb4c293f8456962e307687592716e8b0f283d475"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-y_auto_renew-y-IT.pdf",
@@ -3205,7 +3205,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "9578d4ebecf8e2aded519648e2c4af5db44f9188bb109220a5f22e78167ad56a"
+   "sha256": "d62fc66c98f2c67a141adf2c43ce6b992a293ca2cfb5394152fb2a63fb642db1"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-y_auto_renew-n-EN.pdf",
@@ -3217,7 +3217,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "860507c6ceba48c70d75999ba31edce59026dab08b8064600f6ee591c6bc8037"
+   "sha256": "33de23a1f0c0ca1cbe83d092cdba9306a6c643f083a7fbbcf2e068e8e3a25242"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-y_auto_renew-n-IT.pdf",
@@ -3229,7 +3229,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "f23f7d4dcfe86a85418182fa69d4a398893230f995a35aa1dd1459bce5c559c9"
+   "sha256": "5e80b658ab83876f7d8590fd219fb87d48cdc5616e48d89a525aa132411dcae7"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-n_auto_renew-y-EN.pdf",
@@ -3241,7 +3241,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "517e2b169d56022c041b40ff002fea8221a99c61adb62f241b82c2a0c8d230f6"
+   "sha256": "4e50ee7ff8b7d6ed829b55ea5b3b812a6636ad42e1a641ab879d66f22f4f7470"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-n_auto_renew-y-IT.pdf",
@@ -3253,7 +3253,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "ff2dccbce9f9f0b958d7ec98165b1a03193a5de067c90ff78b82b078a978ffbe"
+   "sha256": "eab4962ebc0a63b1d045b4f15719d22450eb6cf56323660780e423709b2d30ea"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-n_auto_renew-n-EN.pdf",
@@ -3265,7 +3265,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "9e8f22bbbc75c2860dd25ba2862c63b3601a7f7a0196e945b7b41c7f1558c892"
+   "sha256": "29a84be1797823543257f608a7ae32e71c7cfca4d4994830d2e2b1251a823054"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-y_dpa-n_auto_renew-n-IT.pdf",
@@ -3277,7 +3277,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "adfaa0c6b4c1e393fdc74b195a4ce2935785e915e6f97d7c56cb2b4b3729c9f6"
+   "sha256": "bdd13b5312ec6609eca6b09710bf85b4ad1985bb4a8bb9a305910de74d7e4b58"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-y_auto_renew-y-EN.pdf",
@@ -3289,7 +3289,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "2487600d6904634dc0dc8f12d39d1fd2ec19285925c4d2f43e9810e7a95840b5"
+   "sha256": "0e1eb3c225d003e1ce70d7f9708d8269e26e1b70b918c7d62d08029d439d3e6e"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-y_auto_renew-y-IT.pdf",
@@ -3301,7 +3301,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "9cd1f0ad9cc5b3a764ae45b145c08ace0697db882d2e9af14deace82f23c16b9"
+   "sha256": "8f6b12027c62bcd3ea4b645b1ecee2b447a9852691f79872972fff8d0a534afc"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-y_auto_renew-n-EN.pdf",
@@ -3313,7 +3313,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "06ce9af469fd2ecfd8ebe5088be54d3ce1fa84b0e03862188385ad04160e7ad3"
+   "sha256": "1b8fe2c5fa75b7901b8f73c5e2bfb84d811f18224d73db3d479633d3c2910e32"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-y_auto_renew-n-IT.pdf",
@@ -3325,7 +3325,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "7cb0412a3c82922ff4c147a940648992779fd6c93fb74014df3fcf77cce1f0c0"
+   "sha256": "c53790ff28400448c399f6cb0082e99201ad5380fbb527990e9bd103c3b9d593"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-n_auto_renew-y-EN.pdf",
@@ -3337,7 +3337,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "814011897c08d1303516331ac43a77604b6e395f937974f577ab2b1b365727b5"
+   "sha256": "cd691a41528d2bec5d5d9aa357c576a940c5008ebe2cc22b05058dcaea28208d"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-n_auto_renew-y-IT.pdf",
@@ -3349,7 +3349,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "f7ba76b37716c111a3696b6f10466d5f8b83c9ab431a398477977870a5fe1005"
+   "sha256": "c664d8be82e7067ee87eae58f392300664f177122d18240bdf33859096df680a"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-n_auto_renew-n-EN.pdf",
@@ -3361,7 +3361,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "e1b25270bc124d79c0a8d6140faf4bb0035f14fe9a8aacb5aae173fca18dcae4"
+   "sha256": "526e7bd552cd0e3098b0cc28bcba9f3f322e813fe6959aefdfa486d87e1f9801"
   },
   {
    "file": "pdf/templates/STAR-TPL-SAAS--sla-n_dpa-n_auto_renew-n-IT.pdf",
@@ -3373,7 +3373,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "7206450dfdfa9dd0c80e8a52fc113d42827e55f3a4f1ccb103791723e74fbaa5"
+   "sha256": "9e5c627889d5a5776496acaac58f8fa8f0302d2799601009b4608d19e42c023f"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-n_subscription-n-EN.pdf",
@@ -3385,7 +3385,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "0f262767283143891f23c91378702f7b326c8ad1e57b9286279d9727830681a8"
+   "sha256": "eeb0560a1bda14aec7a4da300772331ddca60a7d1958638757bf7cf2fed4c843"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-n_subscription-n-IT.pdf",
@@ -3397,7 +3397,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "d4fbb75bb320c8682a28e652d5e4848bc5d721f9d0f5c60404132c539cadee6e"
+   "sha256": "b0595a2467b803c7e66975f452dadc8c38c3aef05c57f25fb5f225bf4c0660ef"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-n_subscription-y-EN.pdf",
@@ -3409,7 +3409,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "82fb5b0200b99f8f7340b263ecfc3c8df0d7421491b10c6143fee5d1161cdc0b"
+   "sha256": "0ec6c7f380521c007030879fa72b8c5175e0b62f447a3ef99a24beee35656058"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-n_subscription-y-IT.pdf",
@@ -3421,7 +3421,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "813e500eeb5af5302464540bf17c586c2ac6ee6114b1e666e595fcbce75b17bc"
+   "sha256": "354e9733ff9e41c1a884cdba49c0d193edefde067ee1353e9ea27746a42b7532"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-y_subscription-n-EN.pdf",
@@ -3433,7 +3433,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "2e725193c1d64e35a1950347692f52134165e0aa96d438d7ed58d84e7cc41bf0"
+   "sha256": "a090a8a808c5770040315944f57b50c63bb90623dcfe2862af41e4840c6194e0"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-y_subscription-n-IT.pdf",
@@ -3445,7 +3445,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "d6695f0d27fea641d1968db5dfdedb1a6ff774448858633b6b774b7448689fec"
+   "sha256": "aec4ba86c4144b265fdc7d933ae619c9f007ef0fb5c4eda1befdb6a414566f47"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-y_subscription-y-EN.pdf",
@@ -3457,7 +3457,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "950108eaaaa68881c62f38f5a95356d78f67ddc2e70afec99153db51b071389d"
+   "sha256": "e98452e14e9d00919cbf9cf63297aac65a27ca3758c8e281131f17c23245fb9f"
   },
   {
    "file": "pdf/templates/STAR-TPL-B2C--digital-y_subscription-y-IT.pdf",
@@ -3469,7 +3469,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "b0fa84ca8ccd28c320dfb306ab1a0334ef66bae7af08e88921950fa33080959a"
+   "sha256": "11eb276fa5019427d0b036f03510f6c9a3816ffe2f079b66550f89e82a064a6d"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-n_retention-y-EN.pdf",
@@ -3481,7 +3481,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "0825540f424b6dac1614e69c3c6fa5f299625aa8d1bddc5f4a3aa7a2ef84fd07"
+   "sha256": "38b7cee89531d399c05da41d55eb4918678294dfa62e31b30548b124315709cf"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-n_retention-y-IT.pdf",
@@ -3493,7 +3493,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "ff247ee3cf3a764aab58eac848b73b06f7ce94b4b20839c3fa7a39c2fb94d7bc"
+   "sha256": "5368276efb7b0d92d17a2681e60c3018cbc52196deeb324ab392827cfb248ed6"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-n_retention-n-EN.pdf",
@@ -3505,7 +3505,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "61407a19e838b967267d8a8aeb55c9f6c7599f1020913948d32b770c4872672d"
+   "sha256": "8e70cc5482b9470344af307adda48533abda3eaabbd544fe13a8f076babbd336"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-n_retention-n-IT.pdf",
@@ -3517,7 +3517,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "78744433b4902bece66ee7d32c6f8be15c1efc7708b8c7f4547ba501248d1ca5"
+   "sha256": "7f19be4f0a83f9f539e1dca1c8b9e64c4de3185f530f5eab8643edb847cc4ef0"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-y_retention-y-EN.pdf",
@@ -3529,7 +3529,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "55354da60be72eca47afc18f7b9a70a0752666d8a4170588abd0be94e23a9ec4"
+   "sha256": "c7e6b5ba0a0514144d9c7788764f11612db63b8592e2fd49a5e2629bd4c24426"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-y_retention-y-IT.pdf",
@@ -3541,7 +3541,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "81b6998ed33ebc02bd08e57701882e504e4e642663c19169ae4f357a028d0ebc"
+   "sha256": "278f63acc7c3c1bf2646526861515b0f35be6ea3b9664911435fada4fbab2209"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-y_retention-n-EN.pdf",
@@ -3553,7 +3553,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "f4394a17ace3d360a7c2daa81c43cdada4a9daa036415723aa3e7be95899aa71"
+   "sha256": "087d5b4ce750d4cb9dcddad97c4d543d1cb4766e2d4adf5dcf4d2940d8868f3a"
   },
   {
    "file": "pdf/templates/STAR-TPL-SUP--exclusive-y_retention-n-IT.pdf",
@@ -3565,7 +3565,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "38f04fe1cd88d6f2390a8ff2df19519b081d6e373e4ea9a058ca4d7501be9d01"
+   "sha256": "02c7f32be895b905f48628fd9755f4a0a70a8dbb1b3e1465dbd2bea9682313da"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-general_transfers-n-EN.pdf",
@@ -3577,7 +3577,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "d7711be2e8cc433c840cb76a556eaf59070ee8e875dfd7948f17099af84ba176"
+   "sha256": "b3f0fbd93c8e1add64c68591e50fadb4d1bd87cd39cef2219f9923b9d2aeb8ee"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-general_transfers-n-IT.pdf",
@@ -3589,7 +3589,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "b73d9f6eea5fb898500c420448fe56ba82f70e87a89410ce4225be095c7a0755"
+   "sha256": "312da4ccd88f65501697383ca8c4ce8bf2112b33bb5e686c6c3880a66ea28ac3"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-general_transfers-y-EN.pdf",
@@ -3601,7 +3601,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "2ee3daed88384848e2eb9d46c9f1410e9d60f6e040cbf183e5cf28d787447198"
+   "sha256": "0fbd2e61b0e948a145e90ebc904ae7d001e51c9e66f03d7569a73928aade0072"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-general_transfers-y-IT.pdf",
@@ -3613,7 +3613,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "dc0bd78967f2384cdecc20a58d96b60406336d4cf88cdae3afd69291b29601a6"
+   "sha256": "5c87449f39aec76ca7a3ad1204b753d9dc066c13fae123291a00ca7c0ed48037"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-specific_transfers-n-EN.pdf",
@@ -3625,7 +3625,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "df83f6920a5cbd5053c0caf598a3fdf67791f3a836b5bd717d82257359f3868f"
+   "sha256": "e096e77122c5bbf688b35777da7fe7b9d2faf4428799039a0e605cfcd4fe8ad1"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-specific_transfers-n-IT.pdf",
@@ -3637,7 +3637,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "66a6099aa62fec41ca26299e061a39598e0bea1802498747e922f35a1612e7e4"
+   "sha256": "994e9e9442667449c690edc00cea5cb707c4965d9cf4085bc13854785668901d"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-specific_transfers-y-EN.pdf",
@@ -3649,7 +3649,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "4f9cf26fddd08e6f4a4e7d4cd7a04164f08f2d2e18855e323929792541efbeb3"
+   "sha256": "fbb1474f53137771b81f010fbdf5b155780cd642f11337e1200d3291a1e0f470"
   },
   {
    "file": "pdf/templates/STAR-TPL-DPA--subprocessors-specific_transfers-y-IT.pdf",
@@ -3661,7 +3661,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 5,
-   "sha256": "b41dd85f14b72653739d650bc2ad5c63463a93abe713dd85fad19ae1f1d7d594"
+   "sha256": "2a72867ef143209903e89da24826728cdbffb6f359c912365e132961459911fe"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-payment_days-15-EN.pdf",
@@ -3673,7 +3673,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "10c37b3dd7ab73308634042809de38c130a2f4220b20bbb5011adbfeda7a8fa4"
+   "sha256": "d656014be4cf8470ba119fb8c6d1796435ec3f1ca508c4dee88a901c4ed0aafd"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-payment_days-15-IT.pdf",
@@ -3685,7 +3685,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "a59903b1c31ccd8d131f44c96e33c1038b487dc8ce7d9eeb3123a8dfe1b4e879"
+   "sha256": "38b962743256efd6db7c1cc3e05b92ae7d3eda1ac5c721ce4eeb7b8106a0ab54"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-payment_days-30-EN.pdf",
@@ -3697,7 +3697,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "58468ac88a67739be0ccc3079f72ba9a39893644ced6fde7b721fa0603974fef"
+   "sha256": "d7ac00b16c31e8cac9064e7365732ebd82e06b2ff4deb8153eee53140c00c33f"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-payment_days-30-IT.pdf",
@@ -3709,7 +3709,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 4,
-   "sha256": "a24fa11dd3f0bc9b0d1bc289cad01bf8b9dceaac9e6677a6695f6da1cb0c32db"
+   "sha256": "c6f2926b671e27cf017243acd93bc587d235e18a7c228a6e1b7583cfed99e7b2"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-performance_days-15-EN.pdf",
@@ -3721,7 +3721,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 3,
-   "sha256": "2e11b84bb3e5a0c08fa513f8dbd30648fc6aec2f5be3b41f12a714ab2c6bd2da"
+   "sha256": "3b8752af10a3d1d5e3f156d89027edaa9cf7b670dde2d4cbae7edb425f10e94c"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-performance_days-15-IT.pdf",
@@ -3733,7 +3733,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 3,
-   "sha256": "46f00b801db32a81f1595d4e26a92eee200fef07eaa824b82b3a6049fe93949a"
+   "sha256": "f24b04cb521beabfb77a18101ebce79a24f33b19f05cd50c1a09ee4f4e7d62b7"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-performance_days-30-EN.pdf",
@@ -3745,7 +3745,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 3,
-   "sha256": "745f7cf336ee8c9fa04ef1964efa35a462fd90dce9bb17569db71bc4b63ca40e"
+   "sha256": "ecaecc304db575db675f89010642f728942c76959e825491910370eca125ae1b"
   },
   {
    "file": "pdf/templates/STAR-TPL-DIF--kind-performance_days-30-IT.pdf",
@@ -3757,7 +3757,7 @@
    "version": "1.0",
    "date": "2026-10-21",
    "pages": 3,
-   "sha256": "d396f7e08bbb8208a2706373d317a9e4bb68c3e9c90d3c601819003de0973f0d"
+   "sha256": "bd5d0bb66621339fbe156cd01c5c90d4143b51c6291fc1c22850ddef79dc264b"
   }
  ]
 }

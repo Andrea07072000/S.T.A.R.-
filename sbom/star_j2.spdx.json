@@ -5,7 +5,7 @@
  "name": "star-j2-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_j2-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "5afc853b4ad1bd946ab4d0c7d1a7ee35ffc4cefdb6aa4798552ea3ed0f11ace9"
+     "checksumValue": "086984085ae69abd621c47a870f6729e10e53c5f7dbc2747ec035451f7e299f5"
     }
    ]
   }

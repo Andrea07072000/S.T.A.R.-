@@ -5,7 +5,7 @@
  "name": "star-mercator-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_mercator-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "3d9d15ac55b5ce51a54d5be0f94119f34fa51676871d3a324796f11eae99d4fb"
+     "checksumValue": "65e75683f3daf966430edef68ffcb7f0c89d59cf7ef18c65329565428d407021"
     }
    ]
   }

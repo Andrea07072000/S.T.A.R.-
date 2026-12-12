@@ -5,7 +5,7 @@
  "name": "star-albers-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_albers-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "8d77a369448b5ee0aece9680e48590e30bb73b656393f605de45e858e69c104d"
+     "checksumValue": "7f2d3f33d4d3700e1a6b278bbae129afc45cf47cdf6caeb3b9f9986bbeb378bb"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-units-0.1.1",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_units-0.1.1-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "4fcb0271aee0167661d042d75aec78eb4df3b0def3f9929ded10d07b2dde59b0"
+     "checksumValue": "69848fd903adae8ec4095ca03b9b0f2395fd886da9ef0620fcfea7d6b2c8d2ec"
     }
    ]
   }

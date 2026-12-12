@@ -5,7 +5,7 @@
  "name": "star-quadrature-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_quadrature-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "7b9b36823cb9f45197a7cfaea6ccf084ce2267f11a0396fa63814a6367c3a61c"
+     "checksumValue": "0401043df9eedc9ba26132a9eb69dbf70f567a87899e4bf048421504c8afb4af"
     }
    ]
   }

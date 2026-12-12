@@ -5,7 +5,7 @@
  "name": "star-rootfind-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_rootfind-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "ac1e37f200b96df8710ed73053de45ba83d6810852c750e8c6486cf03de8efdf"
+     "checksumValue": "e79b5162e42f90a81e7a548402c9bf339a59faba1ae37075ae92254ff7931703"
     }
    ]
   }

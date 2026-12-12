@@ -5,7 +5,7 @@
  "name": "star-atmosphere-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_atmosphere-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "a3b86904c97298a02abb6b47b60c248aa6112f0e43aeacbfa03fb2ec9068a0e7"
+     "checksumValue": "31813872305543549b87dfd4b792d4ad4acfbfb5197727d63b79180d48be169f"
     }
    ]
   }

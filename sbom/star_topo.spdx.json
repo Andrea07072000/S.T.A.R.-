@@ -5,7 +5,7 @@
  "name": "star-topo-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_topo-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "c5d0879110e61091266314919fa7af702e32cdf9c83c5101b7609a8f182b7685"
+     "checksumValue": "633d3de80d5602788fb6fb5ddd26c607514fa01998521e6b87d4ba1d6d00d3f4"
     }
    ]
   }

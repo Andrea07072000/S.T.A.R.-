@@ -5,7 +5,7 @@
  "name": "star-galactic-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_galactic-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "bd9194e5f1e9e820d41dc26d9ff0f56567cbabe2867dc553ff19f1f651a21ceb"
+     "checksumValue": "8039e79cc604098e3f9cd37756ccdef8dc6d847e98860de6b08bf7113643e9a1"
     }
    ]
   }

@@ -1,0 +1,96 @@
+{
+ "schema": "star.brand.v1",
+ "made_by": "gen/brand_logo.py",
+ "script_sha256": "134c652b6c5d5f2a3550d5854ac3e6cb9fc6ab6eb5515a0e6eeb922a12be961e",
+ "sources": {
+  "star_logo_founder_2026-12-11.jpg": {
+   "sha256": "f52d364efc7a8202779d622ea460c1cc591770bd4cd149d5d5d568631c7f1f18",
+   "bytes": 212137,
+   "from": "founder, chat of 2026-12-11"
+  },
+  "stark_app_founder_2026-12-11.jpg": {
+   "sha256": "6ae0f07277be96d5626dd7147b25450da5c107b7da048c33691488df1767eafa",
+   "bytes": 154948,
+   "from": "founder, chat of 2026-12-11"
+  }
+ },
+ "trace": {
+  "body_paths": 5,
+  "green_paths": 1,
+  "points": 221
+ },
+ "files": {
+  "public/assets/images/star_mark.svg": {
+   "sha256": "e2ea9b99572a40a521432fc9594b73490a926cfce68f5afbc8e6526d3560b00e",
+   "bytes": 3368
+  },
+  "public/assets/images/star_favicon.svg": {
+   "sha256": "c9fb61b5448152bdf2cfd7c7a3b8aba99fd65c413535b86bd875cb71e6f41352",
+   "bytes": 3468
+  },
+  "public/assets/images/star_logo_dark_transparent.png": {
+   "sha256": "f7b67aced1870e25bca9ae35cca3b1000223254f356160237b5ec640d1b70c1c",
+   "bytes": 47448
+  },
+  "public/assets/images/star_logo_white_transparent.png": {
+   "sha256": "244d0a566b6d0023f5dc14a943ee546a0d4d2dde73be9a045743bc7cce72842f",
+   "bytes": 20517
+  },
+  "public/assets/images/brand/star-logo-1024.png": {
+   "sha256": "0db62c9db2d7d4d2a51a6339b9b982becee0f4095505783e1d4ef95a1fe83137",
+   "bytes": 388991
+  },
+  "public/assets/images/brand/star-logo-1024.webp": {
+   "sha256": "724c7184b165294f82c41b5ced1b7a376349e8be056d22e936984167fd9b3e54",
+   "bytes": 85546
+  },
+  "public/assets/images/brand/star-logo-512.webp": {
+   "sha256": "e7310899cfb1000d6d646953ed51d4a1d039376577411096b9b96387576b081f",
+   "bytes": 39098
+  },
+  "brand/src/star_mark_3d.svg": {
+   "sha256": "da4cff6de5a17e440d9ccc8d6c33d2bd70c2a94a6b6d23c114fe8a7703112244",
+   "bytes": 3368
+  },
+  "public/assets/images/stark/stark-icon-192.png": {
+   "sha256": "6761d4d09936a485cbe0c0dee7db67270e463b7dbd6972ccf34e023ae4108f70",
+   "bytes": 34822
+  },
+  "public/assets/images/stark/stark-icon-512.png": {
+   "sha256": "096fcca8f12cb6ca3087e878916d996563c52bdef8f53233a3b606a7d516f5d2",
+   "bytes": 195396
+  },
+  "public/assets/images/stark/stark-maskable-512.png": {
+   "sha256": "314116131fe8f9ebb500cdaa6da9c2b479d139d2c99d5763a1f1a7d3740c99d0",
+   "bytes": 143090
+  },
+  "public/assets/images/stark/stark-apple-touch-180.png": {
+   "sha256": "636df0a2530be002117316471359628eabfda1dd7a9fb6ddd99ae6df1769f35d",
+   "bytes": 19818
+  },
+  "public/assets/images/stark/stark-icon-16.png": {
+   "sha256": "93e316ea867a28707f2184f6117a2bc6eaa092c924fa3719e9621c003d8a2d68",
+   "bytes": 507
+  },
+  "public/assets/images/stark/stark-icon-32.png": {
+   "sha256": "67f2496835f0f9feeabb627b1fc98ee91a9f127c6d3040ecde5ee8343860bfc3",
+   "bytes": 1082
+  },
+  "public/assets/images/stark/stark-icon-48.png": {
+   "sha256": "7ed4e65fd937b358be5339b5de744d61be1635434f8a54cc177535e3b4e6387f",
+   "bytes": 1983
+  },
+  "public/assets/images/stark/stark.ico": {
+   "sha256": "2fb7c8d8f939e8b978b869bf194f3849cad6f6427448766d808e635d343341b0",
+   "bytes": 42329
+  },
+  "public/assets/images/stark/stark-splash.webp": {
+   "sha256": "0787e40c37cbfd20bb60cf3f6cb878a273d4a39a3380865056266d8951f0c8b8",
+   "bytes": 19834
+  },
+  "public/assets/images/stark/stark-wordmark.webp": {
+   "sha256": "cf8fd2ed0b569582e2234fa7f124e6712b548287519e1afb756025548f02e2a2",
+   "bytes": 27732
+  }
+ }
+}

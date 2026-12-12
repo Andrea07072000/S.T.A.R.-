@@ -5,7 +5,7 @@
  "name": "star-precession-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_precession-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "52fbad665dcd0c6ef432dc57f9cc4ed298da3d46c906e1ec1dc0649c59ddb2b6"
+     "checksumValue": "fdbdc0350b4b6ff99e640d5547db2cc30f9407ed24d7f800843f409adcea5f7b"
     }
    ]
   }

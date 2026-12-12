@@ -5,7 +5,7 @@
  "name": "star-twobody-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_twobody-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "2abb68b1d6adccfc4b40a8cb9614a90598305872c94070e572e832a9804e3a86"
+     "checksumValue": "c60ba4d8afa097e2c483826fb6d444f87fbe16c00920bc3246cfa8afe034b8d9"
     }
    ]
   }

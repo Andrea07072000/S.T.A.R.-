@@ -4,7 +4,7 @@
  "serialNumber": "urn:uuid:2d48d92c-8f37-59da-a5d1-e9f309e0a203",
  "version": 1,
  "metadata": {
-  "timestamp": "2026-12-10T00:00:00Z",
+  "timestamp": "2026-12-12T00:00:00Z",
   "authors": [
    {
     "name": "Andrea Cavazzini"
@@ -38,7 +38,7 @@
    "hashes": [
     {
      "alg": "SHA-256",
-     "content": "2949449d79912242f120262cfc4727b30fe65cb93ffae652fc94e486f0e52692"
+     "content": "566ea6e9e235584d0156fab5e019c2a3af3bc4600d46d7c84f246f621b66cf75"
     }
    ]
   },

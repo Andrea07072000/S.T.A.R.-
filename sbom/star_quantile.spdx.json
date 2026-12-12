@@ -5,7 +5,7 @@
  "name": "star-quantile-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_quantile-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "5c508b989614762c67626857514d30d7b121bb4fff4ff2c1b7170c844532a9ec"
+     "checksumValue": "dcb4f240970f17c077847229552cdd0105245922981027c66e55d1ae4aeefd43"
     }
    ]
   }

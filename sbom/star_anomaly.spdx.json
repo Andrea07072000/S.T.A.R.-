@@ -5,7 +5,7 @@
  "name": "star-anomaly-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_anomaly-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "c48a9f19b9d9a7ab616c150fe22e58b420b83f681945240481c733aef70455ac"
+     "checksumValue": "fe068f4bb7f666570d17a800d98cd175cdb3ea2c0c9be7726364c05d7652565f"
     }
    ]
   }

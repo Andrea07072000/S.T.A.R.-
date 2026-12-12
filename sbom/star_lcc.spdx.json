@@ -5,7 +5,7 @@
  "name": "star-lcc-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_lcc-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "c4701cbabd102cb7992bebaed5e136dd8279740e354b94c38ce4d02471353989"
+     "checksumValue": "ea913c563d0e969bdb47cd0a9486e8bad1213d92a5537ad0d8c6227a69b78559"
     }
    ]
   }

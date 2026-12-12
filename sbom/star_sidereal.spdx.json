@@ -5,7 +5,7 @@
  "name": "star-sidereal-0.1.2",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_sidereal-0.1.2-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "198442a6e9c32efcce19b686e71176aa7d382bad075dddf907ded9d205345212"
+     "checksumValue": "95df15d67bd46b9a39b1c4ea70c92022621cff94467f8c3a2d494492138c3fbf"
     }
    ]
   }

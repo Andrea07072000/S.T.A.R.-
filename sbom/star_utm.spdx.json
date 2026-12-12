@@ -5,7 +5,7 @@
  "name": "star-utm-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_utm-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "440fafddf4ef51d3e478924a9397f770b5ddeba76c30da1bf4ee8658ee55404d"
+     "checksumValue": "4126caa0b3705223b126148853de242523661c4834b352c373cf4768adec8466"
     }
    ]
   }

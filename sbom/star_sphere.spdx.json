@@ -5,7 +5,7 @@
  "name": "star-sphere-0.1.1",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_sphere-0.1.1-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "ee5ff90199040e04b2748c45be4cd2c12b5bf2465d0f5848f77c9c14e0bf0695"
+     "checksumValue": "4aa97ebe2c2c676d5d7489bd955c93337cb3696dd73244175cd5e4e6f00d117a"
     }
    ]
   }

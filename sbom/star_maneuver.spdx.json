@@ -5,7 +5,7 @@
  "name": "star-maneuver-0.2.2",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_maneuver-0.2.2-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-10T00:00:00Z",
+  "created": "2026-12-12T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "66ae3d9c2d739dfde0cb2964608398c847fe53e75ffd4917f62d57a0e22df31c"
+     "checksumValue": "b019299e7341f73a1abaecadcabc446299739a37a0f916989ff3ad11dd063b98"
     }
    ]
   }
