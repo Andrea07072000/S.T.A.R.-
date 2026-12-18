@@ -5,7 +5,7 @@
  "name": "star-spacepacket-0.1.1",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_spacepacket-0.1.1-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "b952d982f5f32f38dda2e9f973454a723cba941d3953ef2b40811e2bc286beba"
+     "checksumValue": "80bda935ee6302d7326b89bfa8272bdbb2d3ea8869db82bf09458be89250bafe"
     }
    ]
   }

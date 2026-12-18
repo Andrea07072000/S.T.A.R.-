@@ -5,7 +5,7 @@
  "name": "star-poly-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_poly-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "4f4c44b4aa262f45e334c537ac3c0fad95ec6de7a89facb5618f86746fa101da"
+     "checksumValue": "d8c0e72b77a08464663b093d9eafac82796ec094d50e9bb9b28f8652bac0445f"
     }
    ]
   }

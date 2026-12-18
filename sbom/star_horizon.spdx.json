@@ -5,7 +5,7 @@
  "name": "star-horizon-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_horizon-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "c85fcd6eef0ac3fc4c82b575fb70708c5ffb1be3493d85fb3392ed4029a37247"
+     "checksumValue": "2fce7629a91bff41eae656903ed34a06f7bf627213ce46222fa47121b0f36415"
     }
    ]
   }

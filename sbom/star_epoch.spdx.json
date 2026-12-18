@@ -5,7 +5,7 @@
  "name": "star-epoch-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_epoch-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "f4f92863062e50efbd7f3adc419094ede112d4f74057ff19fe02be4e69155b2b"
+     "checksumValue": "e0863aab36af817b00bf094c236c046c2db85333ab8e24662d4c1be44a314355"
     }
    ]
   }

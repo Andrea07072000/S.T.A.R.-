@@ -5,7 +5,7 @@
  "name": "star-chebyshev-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_chebyshev-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "bf360645d1b680ed9af32dd242e9cfb752145288eaf3e990bdc3604dc24d4914"
+     "checksumValue": "821dc13a0b393921395b19f3d9f48be7b7ea9f368ccf3789e345f1be9627b971"
     }
    ]
   }

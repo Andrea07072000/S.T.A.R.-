@@ -5,7 +5,7 @@
  "name": "star-lambert-0.1.3",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_lambert-0.1.3-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "58ac9067b7c97fa9d5d02a749c4fb7a1807971980ed7a971b74aa082a9560da8"
+     "checksumValue": "96646c6076899bfc8f8f851addd79d938240c6f2daa5f0033edb0a843ad009ed"
     }
    ]
   }

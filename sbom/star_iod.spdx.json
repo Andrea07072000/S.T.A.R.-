@@ -5,7 +5,7 @@
  "name": "star-iod-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_iod-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "b79e12189ec0f26b80bccd99e1d06d0de7582523b0f361c7365ed2a97a05fc45"
+     "checksumValue": "cb7a1e5532aeb62bebf326df543c86eba48f87dd8509ff49dafa769887c045af"
     }
    ]
   }

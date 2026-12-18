@@ -5,7 +5,7 @@
  "name": "star-vec3-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_vec3-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "df2baf7179d984a24221237bada95b3380043a334676ffc3faeac2b7a92ead67"
+     "checksumValue": "d3d46a1324a3a6468079a210a957bdce2c75e55d5650f80afdd435ecfe350ad2"
     }
    ]
   }

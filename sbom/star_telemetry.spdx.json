@@ -5,7 +5,7 @@
  "name": "star-telemetry-0.2.7",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_telemetry-0.2.7-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "261cbc4ab3d4b27d2feb600309d84da1f75bc031a84fa511a85734fa0a7c9974"
+     "checksumValue": "caa20ad15013d8b1574d8831b7abbfef419ccc3da43848c13620a370f375578c"
     }
    ]
   }

@@ -5,7 +5,7 @@
  "name": "star-timecode-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_timecode-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "bf649e971ffeb09d0be0a2c944f5accc32e04b56c146f7a7965a928d49dfaa60"
+     "checksumValue": "1fcd98615ca3bf242aa22aa0b74b360ddc4b40b77b5eb8eed3df7b12eeee1f1a"
     }
    ]
   }

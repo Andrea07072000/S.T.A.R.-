@@ -5,7 +5,7 @@
  "name": "star-cw-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_cw-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "b8c423da52784ec91962b120cc5e5f99aec8266c39b5398d219dd1d936e3dd0c"
+     "checksumValue": "d3942ff2e83dc73f23db5da0d0dddbedf20713decbf013f39ef124b1466ce7e5"
     }
    ]
   }

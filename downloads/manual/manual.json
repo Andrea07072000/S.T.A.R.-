@@ -2,11 +2,11 @@
  "en": {
   "file": "star-manual-en.pdf",
   "pages": 43,
-  "sha256": "1c352aaaffafc52bf23f7bf82becf66e22eb51984d2ed2acab452234d6487c4a"
+  "sha256": "d6d4c56061c589551e9bc3e2fe998571d108aca9b0b4f37688bfe00501245c8e"
  },
  "it": {
   "file": "star-manual-it.pdf",
   "pages": 44,
-  "sha256": "4b5b5d029de1f02d75ff54c65b9cea4dc47ed0b4545bbcc80a445122fbf16a25"
+  "sha256": "74ad63a926daccd292a556e8d1ebf4046cf41e632a2d64cc44da219eb6b9f4b5"
  }
 }

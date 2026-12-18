@@ -5,7 +5,7 @@
  "name": "star-cdm-0.2.2",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_cdm-0.2.2-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "aefaa0bbe0f2937f975ba03c61dfca886fdbc1e9fa626c7c47ae5e7f43baf9ac"
+     "checksumValue": "c79938ce0c8a03722c81a16be63ee7b9522709f4e3be70c1d74da2c936736b11"
     }
    ]
   }

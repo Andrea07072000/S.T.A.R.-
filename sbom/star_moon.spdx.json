@@ -5,7 +5,7 @@
  "name": "star-moon-0.1.0",
  "documentNamespace": "https://andrea07072000.github.io/S.T.A.R.-/sbom/star_moon-0.1.0-dc09f61d",
  "creationInfo": {
-  "created": "2026-12-12T00:00:00Z",
+  "created": "2026-12-17T00:00:00Z",
   "creators": [
    "Person: Andrea Cavazzini",
    "Tool: star-site-gen"
@@ -34,7 +34,7 @@
    "checksums": [
     {
      "algorithm": "SHA256",
-     "checksumValue": "67a61c8ab3f2ee0a20b82458cbc80c3b69ad9c82c20fc76678bdfe76cc80bc06"
+     "checksumValue": "2695f8e2514fac49d6537a5b8bd030db0797a7dae1066a9294385182eaaef2c7"
     }
    ]
   }
